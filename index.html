@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Camilapp</title>
+<meta name="claude:search" content="Landing page en español de una app que ayuda a mujeres a poner en palabras cómo se sienten y priorizar sus pendientes. Incluye una conversación de ejemplo con forma de chat, tres pasos de cómo funciona, una sección sobre el ciclo, lecturas educativas y un formulario para unirse a un piloto. Estilo ilustrado y cálido en rosa, crema, azul profundo y turquesa con divisiones onduladas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE warm, close, a friend's notebook; occasion page
+   IDEA an illustrated day planner left open on a desk, with a chat beside it
+   PICTURE hand-drawn desk still life: open agenda, phone with chat, mug, moon and sun
+   COLOUR blush pink ground, cream bands, deep ink blue, hot pink and teal accents
+   TYPE Fraunces display + DM Sans text
+   LAYOUT laptop: title and CTA left, drawing right; phone: title, drawing, buttons */
+:root{color-scheme:light;--pink:#ffc9d6;--cream:#fff5e9;--ink:#241a7a;--ink2:#3b2f95;--hot:#ec3f8c;--teal:#25c7bd;--tealbg:#c9f1ec;--text:#211a4f;--muted:#4d4675}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--cream);color:var(--text);font:17px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;color:var(--ink);line-height:1.08;letter-spacing:-.015em;text-wrap:balance;margin:0 0 .5em}
+h1{font-size:clamp(34px,4.6vw,56px);font-weight:700}
+h2{font-size:clamp(30px,3.6vw,44px);font-weight:700}
+h3{font-size:clamp(21px,2vw,25px);font-weight:500}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto}
+.band{padding:clamp(36px,6vw,88px) max(5vw,18px)}
+.wave{display:block;width:100%;height:clamp(36px,6vw,80px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;border-radius:999px;background:var(--hot);color:#fff;font-weight:700;text-decoration:none;border:2.5px solid var(--ink);box-shadow:4px 4px 0 var(--ink);transition:transform .15s,box-shadow .15s;font-size:16px;cursor:pointer;font-family:inherit}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.link{font-weight:700;color:var(--ink);text-underline-offset:5px;text-decoration-thickness:2px;padding:12px 4px}
+/* nav */
+header{background:var(--pink);padding:14px max(5vw,18px)}
+nav{max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:10px 26px}
+.logo{display:flex;align-items:center;gap:10px;font:700 26px Fraunces,Georgia,serif;color:var(--ink);text-decoration:none;margin-right:auto}
+nav .links{display:flex;flex-wrap:wrap;gap:4px 22px}
+nav .links a{color:var(--ink);font-weight:500;text-decoration:none;padding:10px 0}
+nav .links a:hover{text-decoration:underline;text-underline-offset:5px}
+nav .btn{min-height:44px;padding:8px 18px;font-size:15px}
+/* hero */
+.hero{background:var(--pink);padding-top:clamp(20px,3vw,40px);padding-bottom:10px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero p{font-size:18px;color:var(--text)}
+.hero .motto{font:700 clamp(24px,2.6vw,32px)/1.15 Fraunces,Georgia,serif;color:var(--hot);margin:.2em 0 .9em}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.art svg{width:100%;height:auto;display:block}
+.ln{fill:none;stroke:var(--ink);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.sk{stroke:var(--ink);stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round}
+/* example */
+.ex .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.tag{display:inline-block;background:var(--tealbg);color:var(--ink);font-weight:700;font-size:14px;border-radius:999px;padding:4px 14px;margin-bottom:14px}
+.phone{background:var(--ink);border-radius:38px;padding:14px;max-width:470px;width:100%;justify-self:center;box-shadow:10px 10px 0 var(--teal)}
+.screen{background:#fff;border-radius:26px;padding:18px 16px 22px;display:flex;flex-direction:column;gap:12px}
+.top{display:flex;align-items:center;gap:10px;padding-bottom:12px;border-bottom:1.5px solid #eee6f5;font-weight:700;color:var(--ink)}
+.top small{display:block;font-weight:400;color:var(--muted);font-size:13px}
+.av{width:38px;height:38px;border-radius:50%;background:var(--teal);display:grid;place-items:center;flex:none;border:2.5px solid var(--ink);font:700 18px Fraunces,serif;color:var(--ink)}
+.msg{max-width:86%;padding:11px 15px;border-radius:20px;font-size:16px;line-height:1.45}
+.msg b{display:block;font-size:13px;margin-bottom:2px}
+.me{align-self:flex-end;background:var(--hot);color:#fff;border-bottom-right-radius:6px}
+.cam{align-self:flex-start;background:var(--tealbg);color:var(--text);border-bottom-left-radius:6px}
+.cam b{color:var(--ink)}
+/* steps */
+.how{background:var(--ink);color:#f4efff}
+.how h2{color:#fff}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.5vw,30px);margin-top:28px}
+.step{background:var(--cream);color:var(--text);border-radius:28px;padding:26px 24px 22px;border:3px solid #fff2}
+.step svg{width:84px;height:84px;display:block;margin-bottom:12px}
+.step h3{display:flex;gap:12px;align-items:baseline}
+.num{flex:none;display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--hot);color:#fff;font:700 18px Fraunces,serif;transform:translateY(-3px)}
+.step p{font-size:16px;margin:0}
+/* cycle */
+.cycle{background:var(--tealbg)}
+.cycle .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.flower{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:460px;width:100%;justify-self:center}
+.pet{aspect-ratio:1;display:grid;place-items:center;text-align:center;padding:16% 14%;font:500 clamp(16px,1.8vw,20px)/1.15 Fraunces,serif;color:var(--ink);border:3px solid var(--ink)}
+.pet:nth-child(1){background:#fff;border-radius:100% 12% 100% 100%}
+.pet:nth-child(2){background:var(--pink);border-radius:12% 100% 100% 100%}
+.pet:nth-child(3){background:var(--cream);border-radius:100% 100% 100% 12%}
+.pet:nth-child(4){background:var(--hot);color:#fff;border-radius:100% 100% 12% 100%}
+.core{position:absolute;left:50%;top:50%;width:30%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:var(--teal);border:3px solid var(--ink);display:grid;place-items:center;text-align:center;font:700 clamp(15px,1.7vw,19px)/1.1 Fraunces,serif;color:var(--ink);padding:6px}
+/* learn */
+.learn{background:var(--cream)}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end;margin-bottom:26px}
+.toc{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
+.toc a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:999px;border:2.5px solid var(--ink);text-decoration:none;font-weight:500;color:var(--ink);background:#fff;font-size:15px}
+.toc a:hover{background:var(--pink)}
+.reads{display:grid;gap:26px}
+.read{background:#fff;border:3px solid var(--ink);border-radius:30px;padding:clamp(22px,3vw,38px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,44px)}
+.read:nth-child(even){background:#fff9fb}
+.read h3{grid-column:1/-1;display:flex;gap:14px;align-items:baseline;font-size:clamp(23px,2.3vw,30px);font-weight:700;margin:0}
+.read p{font-size:16px}
+.src{font-size:13px;color:var(--muted);font-weight:500;white-space:nowrap}
+.try{background:var(--tealbg);border-radius:22px;padding:20px 22px;align-self:start}
+.try strong{color:var(--ink);font-family:Fraunces,serif;font-size:19px;display:block;margin-bottom:6px}
+.try p:last-child{margin-bottom:0}
+details{margin-top:12px;border-top:2px dashed #24197a40;padding-top:10px}
+summary{cursor:pointer;font-weight:700;color:var(--hot);min-height:44px;display:flex;align-items:center}
+.tbl{overflow-x:auto;grid-column:1/-1}
+table{border-collapse:collapse;width:100%;font-size:15px;background:#fff;border-radius:16px;overflow:hidden}
+th{background:var(--ink);color:#fff;text-align:left;padding:10px 14px;font-weight:700}
+td{padding:10px 14px;border-top:1.5px solid #ebe4f3;vertical-align:top}
+tr:nth-child(even) td{background:#fff5e9}
+.blank{display:inline-block;min-width:5em;border-bottom:2px solid var(--ink)}
+/* pilot */
+.pilot{background:var(--pink)}
+.pilot .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,72px);align-items:center}
+.card{background:var(--cream);border:3px solid var(--ink);border-radius:32px;padding:clamp(24px,3vw,36px);box-shadow:10px 10px 0 var(--ink)}
+.card label{display:block;font-weight:700;color:var(--ink);margin-bottom:10px;font-size:17px}
+.card input{width:100%;font:16px "DM Sans",sans-serif;padding:14px 16px;border-radius:16px;border:2.5px solid var(--ink);background:#fff;margin-bottom:16px;color:var(--text)}
+.card .btn{width:100%}
+.note{font-size:14px;color:var(--muted);margin:12px 0 0}
+.ok{display:none;background:var(--tealbg);border-radius:14px;padding:10px 14px;margin-top:14px;font-size:15px}
+footer{background:var(--ink);color:#e9e3ff;padding:36px max(5vw,18px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 30px;align-items:center;justify-content:space-between}
+footer .logo{color:#fff;margin:0}
+footer p{margin:0}
+.float{animation:fl 5s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+@keyframes fl{50%{transform:translateY(-8px) rotate(4deg)}}
+@media (prefers-reduced-motion:reduce){.float{animation:none}html{scroll-behavior:auto}.btn{transition:none}}
+@media (max-width:900px){.steps{grid-template-columns:minmax(0,1fr)}.step{display:grid;grid-template-columns:84px minmax(0,1fr);gap:0 18px}.step svg{grid-row:span 2;margin:0}.read{grid-template-columns:minmax(0,1fr)}.intro{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:720px){.hero .wrap,.ex .wrap,.cycle .wrap,.pilot .wrap{grid-template-columns:minmax(0,1fr)}.hero .txt{display:contents}.txt-a{order:0}.art{order:1;max-width:440px;margin:0 auto;width:100%}.txt-b{order:2}nav .links{display:none}}
+@media (max-width:600px){.step{grid-template-columns:minmax(0,1fr)}.step svg{width:64px;height:64px;margin-bottom:8px}table{font-size:14px}th,td{padding:8px 10px}.phone{border-radius:30px;padding:10px}.screen{border-radius:22px}}
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a class="logo" href="#inicio" aria-label="Camilapp, inicio">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" fill="#25c7bd" stroke="#241a7a" stroke-width="3"/><path d="M11 21c3 4 11 4 14 0" fill="none" stroke="#241a7a" stroke-width="3" stroke-linecap="round"/><circle cx="13" cy="15" r="2" fill="#241a7a"/><circle cx="23" cy="15" r="2" fill="#241a7a"/></svg>
+      Camilapp
+    </a>
+    <div class="links">
+      <a href="#ejemplo">Un día con Camila</a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#ciclo">Tu ciclo</a>
+      <a href="#aprende">Aprende</a>
+    </div>
+    <a class="btn" href="#piloto">Quiero participar en el piloto</a>
+  </nav>
+</header>
+
+<section class="band hero" id="inicio">
+  <div class="wrap">
+    <div class="txt">
+      <div class="txt-a">
+        <h1>Tu agenda dice qué tienes que hacer. ¿Cómo te sientes para hacerlo?</h1>
+      </div>
+      <div class="txt-b">
+        <p>Hay días en que tienes energía para abordar lo más difícil. Otros, te cuesta hasta decidir por dónde empezar. Camilapp te ayuda a poner en palabras cómo te sientes y a elegir qué priorizar entre tus pendientes de trabajo y de casa.</p>
+        <p class="motto">Camila te propone. Tú decides.</p>
+        <div class="cta">
+          <a class="btn" href="#piloto">Quiero participar en el piloto</a>
+          <a class="link" href="#ejemplo">Ver un ejemplo</a>
+        </div>
+      </div>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 520 470">
+        <!-- backdrop blob -->
+        <path d="M70 250c-30-90 40-190 150-200 110-10 230 40 250 140 20 100-40 200-160 220-120 20-210-60-240-160z" fill="#fff5e9"/>
+        <!-- moon & sun -->
+        <g class="float"><path d="M92 70a42 42 0 1 0 50 58 34 34 0 1 1-50-58z" fill="#241a7a"/></g>
+        <circle cx="440" cy="78" r="26" fill="#ffd25e" class="sk"/>
+        <g class="ln" stroke-width="3"><path d="M440 36v-12M440 132v-12M398 78h-12M494 78h-12M410 48l-8-8M478 116l-8-8M470 48l8-8M402 116l8-8"/></g>
+        <!-- agenda -->
+        <g transform="rotate(-6 230 300)">
+          <path d="M70 230h160v190H70z" fill="#fff" class="sk"/>
+          <path d="M230 230h160v190H230z" fill="#fff" class="sk"/>
+          <path d="M70 420h320" class="ln"/>
+          <path d="M326 226v70l14-12 14 12v-70" fill="#ec3f8c" class="sk"/>
+          <g class="ln" stroke-width="3">
+            <rect x="92" y="262" width="16" height="16" rx="3" fill="#25c7bd"/><path d="M95 270l4 5 8-10"/><path d="M120 270h86"/>
+            <rect x="92" y="298" width="16" height="16" rx="3"/><path d="M120 306h70"/>
+            <rect x="92" y="334" width="16" height="16" rx="3"/><path d="M120 342h80"/>
+            <rect x="92" y="370" width="16" height="16" rx="3"/><path d="M120 378h56"/>
+            <path d="M254 320h110M254 350h90M254 380h104"/>
+          </g>
+          <!-- little heart sticker -->
+          <path d="M282 270c-8-12-26-4-18 10l18 16 18-16c8-14-10-22-18-10z" fill="#ec3f8c" class="sk" stroke-width="3"/>
+          <g fill="#241a7a"><circle cx="230" cy="250" r="5"/><circle cx="230" cy="290" r="5"/><circle cx="230" cy="330" r="5"/><circle cx="230" cy="370" r="5"/><circle cx="230" cy="410" r="5"/></g>
+        </g>
+        <!-- phone -->
+        <g transform="rotate(8 410 270)">
+          <rect x="356" y="160" width="118" height="214" rx="22" fill="#241a7a"/>
+          <rect x="366" y="176" width="98" height="184" rx="14" fill="#fff"/>
+          <rect x="376" y="192" width="64" height="26" rx="12" fill="#c9f1ec"/>
+          <rect x="398" y="228" width="56" height="26" rx="12" fill="#ec3f8c"/>
+          <rect x="376" y="264" width="72" height="40" rx="12" fill="#c9f1ec"/>
+          <g fill="#241a7a"><circle cx="392" cy="205" r="3"/><circle cx="403" cy="205" r="3"/><circle cx="414" cy="205" r="3"/></g>
+        </g>
+        <!-- mug -->
+        <path d="M60 330h66v62c0 14-12 24-33 24s-33-10-33-24z" fill="#ec3f8c" class="sk"/>
+        <path d="M126 346c22-2 24 34 0 34" class="ln"/>
+        <path d="M80 312c-8-12 8-16 0-30M102 312c-8-12 8-16 0-30" class="ln" stroke-width="3"/>
+        <!-- sprig -->
+        <path d="M470 430c-10-50-6-90 10-130" class="ln"/>
+        <path d="M474 380c-22-4-34-18-34-34 20 2 32 14 34 34zM478 340c18-8 26-22 24-40-18 6-26 20-24 40z" fill="#25c7bd" class="sk" stroke-width="3"/>
+        <!-- sparkles -->
+        <g fill="#ec3f8c" class="sk" stroke-width="2.5">
+          <path d="M300 60l7 20 20 7-20 7-7 20-7-20-20-7 20-7z"/>
+        </g>
+        <path d="M190 120l5 14 14 5-14 5-5 14-5-14-14-5 14-5z" fill="#241a7a"/>
+        <path d="M30 200l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#25c7bd"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" style="background:var(--cream)"><path d="M0 0h1440v30c-180 40-360 40-540 10S540-10 360 20 120 70 0 40z" fill="#ffc9d6"/></svg>
+
+<section class="band ex" id="ejemplo">
+  <div class="wrap">
+    <div>
+      <span class="tag">Ejemplo de conversación</span>
+      <h2>Así se ve un día con Camila</h2>
+      <p>Una mañana cualquiera: poco sueño, una reunión cerca y varios pendientes a la vez. Camila pregunta antes de sugerir, y la decisión final siempre es tuya.</p>
+      <svg viewBox="0 0 290 120" width="290" style="max-width:100%;height:auto" aria-hidden="true">
+        <path d="M20 90c30-60 70-60 100-20s70 40 100-10" class="ln" stroke="#25c7bd" style="stroke:#25c7bd" />
+        <circle cx="20" cy="90" r="9" fill="#ec3f8c" class="sk" stroke-width="3"/>
+        <circle cx="120" cy="70" r="9" fill="#fff" class="sk" stroke-width="3"/>
+        <circle cx="220" cy="60" r="9" fill="#25c7bd" class="sk" stroke-width="3"/>
+        <text x="4" y="116" font-size="14" fill="#4d4675" font-family="DM Sans">Cómo estás</text>
+        <text x="94" y="40" font-size="14" fill="#4d4675" font-family="DM Sans">Qué urge</text>
+        <text x="186" y="30" font-size="14" fill="#4d4675" font-family="DM Sans">Primer paso</text>
+      </svg>
+    </div>
+    <div class="phone" role="group" aria-label="Ejemplo de conversación con Camila">
+      <div class="screen">
+        <div class="top"><span class="av">C</span><span>Camila<small>Tu compañera para organizar el día</small></span></div>
+        <div class="msg me"><b>Tú</b>«Dormí mal, tengo una reunión a las diez y todavía me falta preparar una presentación. También tengo varios correos pendientes. ¿Por dónde empiezo?»</div>
+        <div class="msg cam"><b>Camila</b>«¿La presentación es para la reunión de las diez?»</div>
+        <div class="msg me"><b>Tú</b>«Sí, solo necesito mostrar el avance y pedir una decisión».</div>
+        <div class="msg cam"><b>Camila</b>«Entonces, ¿qué te parece empezar por dos diapositivas? Una con el avance y otra con la decisión que necesitas. Después de la reunión puedes revisar los correos con más calma».</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" style="background:var(--cream)"><path d="M0 40c160-40 360-40 560 0s400 40 560 0 240-30 320-10v50H0z" fill="#241a7a"/></svg>
+
+<section class="band how" id="como-funciona">
+  <div class="wrap">
+    <h2>¿Cómo funciona Camilapp?</h2>
+    <div class="steps">
+      <article class="step">
+        <svg viewBox="0 0 84 84" aria-hidden="true"><path d="M10 18h64v40H38l-16 14V58H10z" fill="#c9f1ec" class="sk"/><path d="M42 48c-10-8-16-12-16-18a7 7 0 0 1 16-2 7 7 0 0 1 16 2c0 6-6 10-16 18z" fill="#ec3f8c" class="sk" stroke-width="3"/></svg>
+        <div><h3><span class="num">1</span>Cuéntale a Camila cómo estás</h3>
+        <p>Registra tu energía, tu ánimo o algún síntoma que quieras recordar. Puedes empezar con algo tan sencillo como «hoy me cuesta concentrarme».</p></div>
+      </article>
+      <article class="step">
+        <svg viewBox="0 0 84 84" aria-hidden="true"><rect x="14" y="10" width="56" height="66" rx="8" fill="#fff" class="sk"/><g class="ln" stroke-width="3"><path d="M24 28l5 5 9-10"/><path d="M44 28h16M44 46h16M44 64h12"/><rect x="24" y="40" width="12" height="12" rx="2"/><rect x="24" y="58" width="12" height="12" rx="2"/></g><circle cx="66" cy="16" r="10" fill="#ec3f8c" class="sk" stroke-width="3"/></svg>
+        <div><h3><span class="num">2</span>Elige qué necesita tu atención</h3>
+        <p>Comparte tus pendientes. Camila te ayuda a distinguir qué tiene un plazo fijo, qué puedes mover y cuál podría ser tu primer paso.</p></div>
+      </article>
+      <article class="step">
+        <svg viewBox="0 0 84 84" aria-hidden="true"><rect x="8" y="12" width="68" height="60" rx="10" fill="#fff" class="sk"/><path d="M16 54c10-24 18-24 26-8s16 16 26-14" class="ln" style="stroke:#25c7bd"/><g class="sk" stroke-width="3"><circle cx="26" cy="38" r="5" fill="#ec3f8c"/><circle cx="50" cy="56" r="5" fill="#ffd25e"/><circle cx="66" cy="34" r="5" fill="#25c7bd"/></g></svg>
+        <div><h3><span class="num">3</span>Descubre tus propios patrones</h3>
+        <p>Al revisar tus registros, puedes observar cómo varían tu energía y tu ánimo a lo largo del tiempo. Si registras tu ciclo menstrual, también puedes tenerlo en cuenta al mirar esas variaciones.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" style="background:var(--tealbg)"><path d="M0 0h1440v20c-200 50-400 60-620 20S200 10 0 50z" fill="#241a7a"/></svg>
+
+<section class="band cycle" id="ciclo">
+  <div class="wrap">
+    <div>
+      <h2>¿Y qué tiene que ver mi ciclo con mi agenda?</h2>
+      <p>Tu ciclo es una parte de tu historia. También cuentan cómo dormiste, lo que estás viviendo y las responsabilidades que tienes ese día.</p>
+      <p>En Camilapp, el punto de partida es lo que tú observas. Tú eliges qué registrar y qué sentido tiene para ti al momento de organizarte.</p>
+    </div>
+    <div class="flower" aria-label="Lo que influye en tu día: cómo dormiste, lo que estás viviendo, tus responsabilidades y tu ciclo">
+      <div class="pet">Cómo dormiste</div>
+      <div class="pet">Lo que estás viviendo</div>
+      <div class="pet">Tus responsabilidades</div>
+      <div class="pet">Tu ciclo</div>
+      <div class="core">Tu día</div>
+    </div>
+  </div>
+</section>
+
+<svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" style="background:var(--cream)"><path d="M0 0h1440v40c-220-50-460-10-700 20S220 70 0 30z" fill="#c9f1ec"/></svg>
+
+<section class="band learn" id="aprende">
+  <div class="wrap">
+    <div class="intro">
+      <h2 style="margin:0">Aprende con Camila</h2>
+      <p style="margin:0">¿Te gustaría entender qué pasa durante tu ciclo? ¿O llegaste aquí porque hoy tienes poca energía y demasiados pendientes? Elige la lectura que más te sirva. Cada una termina con algo que puedes probar en tu vida cotidiana.</p>
+    </div>
+    <div class="toc">
+      <a href="#dia-1">¿Qué significa «día 1»?</a>
+      <a href="#ovulacion">¿Cómo sabe el ovario cuándo liberar un óvulo?</a>
+      <a href="#cansancio">¿Cansada antes de la regla?</a>
+      <a href="#poca-energia">Poca energía: ¿por dónde empiezo?</a>
+      <a href="#perimenopausia">Perimenopausia</a>
+    </div>
+
+    <div class="reads">
+      <article class="read" id="dia-1">
+        <h3><span class="num">1</span>¿Qué significa «día 1» de tu ciclo?</h3>
+        <div>
+          <p>El día 1 es el primer día de tu menstruación. El ciclo se cuenta desde ese día hasta el día anterior a la siguiente regla. Por eso, cuando te preguntan cuánto dura tu ciclo, necesitas dos fechas de inicio. Los días de sangrado responden a otra pregunta. <span class="src">Fuente: csd.gob.es</span></p>
+        </div>
+        <div class="try">
+          <strong>Pruébalo con un ejemplo</strong>
+          <p>Si tu menstruación empezó el 3 de mayo, dejaste de sangrar el 7 y la siguiente regla llegó el 31 de mayo, ¿cuánto duró tu ciclo?</p>
+          <details><summary>Ver respuesta</summary><p>28 días de ciclo, del 3 al 30 de mayo, y 5 días de sangrado, del 3 al 7. El 31 ya es el día 1 del siguiente ciclo.</p></details>
+        </div>
+      </article>
+
+      <article class="read" id="ovulacion">
+        <h3><span class="num">2</span>¿Cómo sabe el ovario cuándo liberar un óvulo?</h3>
+        <div>
+          <p>Hay una conversación entre el cerebro y los ovarios. Al comenzar el ciclo, la hipófisis, una glándula situada en la base del cerebro, libera una hormona llamada FSH. Esta ayuda a que crezcan los folículos, pequeñas estructuras del ovario que contienen óvulos. A medida que crece, el folículo dominante produce más estradiol, un tipo de estrógeno. <span class="src">Fuente: medicina.uc.cl</span></p>
+          <p>Cuando el estradiol se mantiene alto el tiempo suficiente, la hipófisis responde con un aumento marcado de otra hormona, la LH. Esa señal desencadena la ovulación. Después, el tejido que queda del folículo produce progesterona, que ayuda a preparar el revestimiento del útero para un posible embarazo. <span class="src">Fuente: medicina.uc.cl</span></p>
+        </div>
+        <div class="try">
+          <strong>Una pregunta para recordar lo aprendido</strong>
+          <p>¿Qué viene primero, el aumento de LH o la liberación del óvulo?</p>
+          <details><summary>Ver respuesta</summary><p>Primero aumenta la LH. La ovulación ocurre después. <span class="src">Fuente: medicina.uc.cl</span></p></details>
+        </div>
+      </article>
+
+      <article class="read" id="cansancio">
+        <h3><span class="num">3</span>«Siempre estoy cansada antes de la regla». ¿Cómo puedo saber si se repite?</h3>
+        <div>
+          <p>Empieza por cambiar <em>siempre</em> por una pregunta concreta. Por ejemplo, «¿cómo me sentí por la tarde esta semana?». Elige un momento fácil de recordar, como después de almorzar, y anota una frase. Incluye también los días en que te sientas bien. Así tendrás con qué comparar.</p>
+        </div>
+        <div class="try">
+          <strong>Prueba Camila</strong>
+          <p>Después de varios ciclos, vuelve a tus notas. ¿El cansancio aparece cerca de la regla? ¿También aparece después de dormir poco, en otros momentos del mes? Puedes encontrar una coincidencia que merezca atención o descubrir que todavía no hay un patrón claro. Ambas respuestas te sirven.</p>
+        </div>
+        <div class="tbl">
+          <table>
+            <thead><tr><th>Día</th><th>Qué noté</th><th>Qué más pasaba</th></tr></thead>
+            <tbody>
+              <tr><td>Lunes</td><td>Me costó retomar el informe después de almorzar.</td><td>Dormí poco. Tuve tres reuniones seguidas.</td></tr>
+              <tr><td>Martes</td><td>Pude concentrarme y terminé el informe.</td><td>Dormí mejor. Dejé la mañana libre de reuniones.</td></tr>
+              <tr><td>Miércoles</td><td>Tuve cólicos. Preferí trabajar sentada.</td><td>Empezó mi menstruación.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="read" id="poca-energia">
+        <h3><span class="num">4</span>Hoy tengo poca energía. ¿Por dónde empiezo?</h3>
+        <div>
+          <p>Son las nueve. A mediodía tu equipo necesita una decisión y en tu lista dice «terminar presentación». Antes de abrir las diapositivas, pregúntate qué necesita saber el equipo para poder decidir. Quizás basta con comparar dos opciones, indicar cuánto cuesta cada una y explicar cuál recomiendas. Ya tienes un primer paso concreto.</p>
+        </div>
+        <div class="try">
+          <strong>Prueba Camila</strong>
+          <p>Elige un pendiente que llevas varios días moviendo. Completa esta frase con algo que puedas hacer hoy.</p>
+          <p>«Para avanzar, lo primero que puedo hacer es <span class="blank"></span>».</p>
+        </div>
+        <div class="tbl">
+          <table>
+            <thead><tr><th>Si en tu lista dice…</th><th>Prueba escribir…</th></tr></thead>
+            <tbody>
+              <tr><td>Preparar la reunión</td><td>Anotar la decisión que necesitamos tomar.</td></tr>
+              <tr><td>Ponerme al día con los correos</td><td>Responder a la persona que necesita mi confirmación para avanzar.</td></tr>
+              <tr><td>Organizar la semana</td><td>Marcar los dos compromisos que tienen fecha fija.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="read" id="perimenopausia">
+        <h3><span class="num">5</span>Perimenopausia: ¿qué puedo observar cuando cambia mi ciclo?</h3>
+        <div>
+          <p>La perimenopausia es la transición hacia la menopausia. Durante esta etapa, las menstruaciones pueden volverse irregulares. Algunas mujeres también experimentan sofocos o sudoración nocturna que interrumpe su descanso. La menopausia se reconoce después de 12 meses consecutivos sin menstruación, cuando no hay otra causa que lo explique. <span class="src">Fuente: espanol.womenshealth.gov</span></p>
+          <p>Si lo que más te afecta es dormir mal, puedes empezar por ahí. Una nota como «el martes me desperté dos veces con calor y al día siguiente tuve que hacer una pausa a media mañana» describe qué ocurrió y cómo influyó en tu día. También te da un ejemplo concreto para conversar con tu matrona o ginecóloga.</p>
+        </div>
+        <div class="try">
+          <strong>Para preparar tu consulta</strong>
+          <p>Completa tres frases.</p>
+          <p>«El cambio que más noto es <span class="blank"></span>».</p>
+          <p>«Lo observo desde <span class="blank"></span>».</p>
+          <p>«En mi vida diaria me afecta cuando <span class="blank"></span>».</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" style="background:var(--pink)"><path d="M0 0h1440v30c-160 40-380 50-600 14S200 20 0 60z" fill="#fff5e9"/></svg>
+
+<section class="band pilot" id="piloto">
+  <div class="wrap">
+    <div>
+      <span class="tag" style="background:#fff">Participa en el piloto</span>
+      <h2>¿Qué tendría que hacer Camila para ayudarte en un día real?</h2>
+      <p>Estamos desarrollando Camilapp junto a mujeres que combinan trabajo, proyectos y responsabilidades personales. En el piloto queremos conocer esos momentos en que organizarte cuesta más, probar las sugerencias de Camila y escuchar qué cambiarías para que te sirvan de verdad.</p>
+    </div>
+    <form class="card" id="form" novalidate>
+      <label for="email">Déjanos tu correo para recibir información sobre el piloto de Camilapp.</label>
+      <input id="email" name="email" type="email" autocomplete="email" placeholder="nombre@correo.com" required>
+      <button class="btn" type="submit">Quiero participar en el piloto</button>
+      <p class="ok" id="ok" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#inicio">Camilapp</a>
+    <p>Camila te propone. Tú decides.</p>
+    <p style="font-size:14px;opacity:.8">© 2026 Camilapp</p>
+  </div>
+</footer>
+
+<script>
+{
+  const f=document.getElementById('form'),ok=document.getElementById('ok'),em=document.getElementById('email');
+  f.addEventListener('submit',e=>{
+    e.preventDefault();
+    ok.style.display='block';
+    if(!em.value||!em.checkValidity()){ok.textContent='Revisa tu correo: parece que falta algo.';em.focus();return;}
+    ok.textContent='Vista previa del diseño: este formulario todavía no está conectado, así que tu correo no se ha enviado.';
+  });
+}
+</script>
+</body>
+</html>
