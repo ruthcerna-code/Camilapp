@@ -112,6 +112,7 @@ tr:nth-child(even) td{background:#fff5e9}
 .card label{display:block;font-weight:700;color:var(--ink);margin-bottom:10px;font-size:17px}
 .card input{width:100%;font:16px "DM Sans",sans-serif;padding:14px 16px;border-radius:16px;border:2.5px solid var(--ink);background:#fff;margin-bottom:16px;color:var(--text)}
 .card .btn{width:100%}
+.card .btn:disabled{opacity:.7;cursor:wait}
 .note{font-size:14px;color:var(--muted);margin:12px 0 0}
 .ok{display:none;background:var(--tealbg);border-radius:14px;padding:10px 14px;margin-top:14px;font-size:15px}
 footer{background:var(--ink);color:#e9e3ff;padding:36px max(5vw,18px)}
@@ -416,12 +417,22 @@ footer p{margin:0}
 
 <script>
 {
-  const f=document.getElementById('form'),ok=document.getElementById('ok'),em=document.getElementById('email');
-  f.addEventListener('submit',e=>{
+  const FORM='https://docs.google.com/forms/d/e/1FAIpQLSfBpaPablh1-OfCwx64CsuP9JC35m5WnrdrJj5NfkII7uQoWg/formResponse';
+  const f=document.getElementById('form'),ok=document.getElementById('ok'),em=document.getElementById('email'),bt=f.querySelector('button');
+  f.addEventListener('submit',async e=>{
     e.preventDefault();
     ok.style.display='block';
-    if(!em.value||!em.checkValidity()){ok.textContent='Revisa tu correo: parece que falta algo.';em.focus();return;}
-    ok.textContent='Vista previa del diseño: este formulario todavía no está conectado, así que tu correo no se ha enviado.';
+    const v=em.value.trim();
+    if(!v||!em.checkValidity()){ok.textContent='Revisa tu correo: parece que falta algo.';em.focus();return;}
+    bt.disabled=true;bt.textContent='Enviando…';
+    try{
+      await fetch(FORM,{method:'POST',mode:'no-cors',body:new URLSearchParams({emailAddress:v})});
+      ok.textContent='¡Gracias! Te escribiremos con información sobre el piloto de Camilapp.';
+      f.reset();
+    }catch(err){
+      ok.textContent='No pudimos enviar tu correo. Revisa tu conexión e inténtalo de nuevo.';
+    }
+    bt.disabled=false;bt.textContent='Quiero participar en el piloto';
   });
 }
 </script>
