@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guía de marca · Camilapp</title>
+  <link rel="stylesheet" href="fuentes/fuentes.css">
+  <style>
+    :root {
+      --turquesa: #19A0A1;
+      --coral: #FF8F50;
+      --sol: #F7D24B;
+      --dorado: #F4C34C;
+      --petroleo: #143F3F;
+      --crema: #FFF9F0;
+      --texto: #143F3F;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--crema);
+      color: var(--texto);
+      font: 17px/1.6 "DM Sans", system-ui, sans-serif;
+    }
+    main { max-width: 920px; margin: 0 auto; padding: 40px 24px 72px; }
+    h1, h2, h3 { font-family: Fraunces, Georgia, serif; color: var(--petroleo); line-height: 1.15; }
+    h1 { font-size: 42px; margin: 0 0 8px; }
+    h2 { font-size: 28px; margin: 40px 0 12px; }
+    h3 { font-size: 20px; margin: 24px 0 8px; }
+    p { margin: 0 0 12px; max-width: 68ch; }
+    .kicker { color: var(--turquesa); font-weight: 700; letter-spacing: .04em; text-transform: uppercase; font-size: 13px; }
+    .lead { font-size: 19px; }
+    .hero {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 28px;
+      align-items: center;
+      background: #fff;
+      border: 2px solid var(--petroleo);
+      border-radius: 28px;
+      padding: 24px;
+    }
+    .hero img { width: 180px; height: 180px; object-fit: contain; }
+    .logos {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: #fff;
+      border: 2px solid var(--petroleo);
+      border-radius: 20px;
+      padding: 16px;
+      text-align: center;
+    }
+    .card img { width: 100%; max-width: 180px; height: 160px; object-fit: contain; }
+    .card.dark { background: var(--petroleo); color: #fff; }
+    .card.dark h3, .card.dark p { color: #fff; }
+    .swatches { display: grid; gap: 12px; }
+    .swatch {
+      display: grid;
+      grid-template-columns: 92px 1fr;
+      gap: 16px;
+      align-items: center;
+      background: #fff;
+      border-radius: 16px;
+      padding: 12px;
+      border: 1.5px solid #d7e6e5;
+    }
+    .chip { width: 92px; height: 72px; border-radius: 12px; border: 2px solid var(--petroleo); }
+    table { width: 100%; border-collapse: collapse; background: #fff; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #d7e6e5; vertical-align: top; }
+    th { background: var(--petroleo); color: #fff; }
+    .sample-title { font-family: Fraunces, Georgia, serif; font-size: 36px; font-weight: 700; margin: 0; }
+    .sample-sub { font-family: Fraunces, Georgia, serif; font-size: 24px; font-weight: 500; margin: 0; }
+    .sample-body { font-family: "DM Sans", sans-serif; font-size: 17px; margin: 0; }
+    ul { padding-left: 1.2em; }
+    code { font-family: Consolas, monospace; background: #fff; padding: 1px 6px; border-radius: 6px; }
+    @media (max-width: 720px) {
+      .hero, .logos { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="kicker">Identidad visual</p>
+    <h1>Guía de marca de Camilapp</h1>
+    <p class="lead">Este documento describe el logo, la tipografía y los colores de Camilapp. Camila te propone. Tú decides.</p>
+
+    <section class="hero">
+      <img src="logo/logo-camilapp-transparente.png" alt="Logo de Camilapp">
+      <div>
+        <h2 style="margin-top:0">1. Logo</h2>
+        <p>El logo es una C turquesa abierta, con una figura interior coral que tiene ojos y sonrisa en verde petróleo, y un sol amarillo a la derecha.</p>
+        <p>La C representa la marca. La figura interior representa a Camila. El sol aporta calidez y energía.</p>
+      </div>
+    </section>
+
+    <h3>Versiones del logo</h3>
+    <div class="logos">
+      <article class="card">
+        <img src="logo/logo-camilapp-transparente.png" alt="Logo con fondo transparente">
+        <h3>Transparente</h3>
+        <p>Uso principal sobre fondos claros de la web.</p>
+      </article>
+      <article class="card">
+        <img src="logo/logo-camilapp-fondo-claro.png" alt="Logo sobre fondo claro">
+        <h3>Fondo claro</h3>
+        <p>Para piezas con fondo crema o blanco.</p>
+      </article>
+      <article class="card dark">
+        <img src="logo/logo-camilapp-fondo-oscuro.png" alt="Logo sobre fondo oscuro">
+        <h3>Fondo oscuro</h3>
+        <p>Para piezas con fondo verde petróleo.</p>
+      </article>
+    </div>
+
+    <h3>Dónde aparece cada color en el logo</h3>
+    <ul>
+      <li><strong>Turquesa:</strong> la letra C exterior.</li>
+      <li><strong>Naranja coral:</strong> la figura interior.</li>
+      <li><strong>Amarillo sol:</strong> el centro del sol.</li>
+      <li><strong>Amarillo dorado:</strong> los rayos del sol.</li>
+      <li><strong>Verde petróleo oscuro:</strong> los ojos y la sonrisa.</li>
+    </ul>
+
+    <h3>Uso del logo</h3>
+    <ul>
+      <li>Dejar aire alrededor del logo. No recortar la C ni el sol.</li>
+      <li>Usar la versión transparente sobre fondos claros.</li>
+      <li>No cambiar los colores del logo ni deformarlo.</li>
+      <li>En la web, el logo va junto al nombre <strong>Camilapp</strong> en el encabezado y el pie.</li>
+    </ul>
+
+    <h2>2. Colores</h2>
+    <p>La paleta sale del logo. Los HEX son aproximados.</p>
+    <div class="swatches">
+      <div class="swatch"><div class="chip" style="background:#19A0A1"></div><div><strong>Turquesa</strong> · #19A0A1<br>Letra C exterior. Color principal de marca. Botones y acentos principales.</div></div>
+      <div class="swatch"><div class="chip" style="background:#FF8F50"></div><div><strong>Naranja coral</strong> · #FF8F50<br>Figura interior. Ilustraciones y destacados.</div></div>
+      <div class="swatch"><div class="chip" style="background:#F7D24B"></div><div><strong>Amarillo sol</strong> · #F7D24B<br>Centro del sol. Acentos visuales.</div></div>
+      <div class="swatch"><div class="chip" style="background:#F4C34C"></div><div><strong>Amarillo dorado</strong> · #F4C34C<br>Rayos del sol. Detalles secundarios.</div></div>
+      <div class="swatch"><div class="chip" style="background:#143F3F"></div><div><strong>Verde petróleo oscuro</strong> · #143F3F<br>Ojos y sonrisa. Títulos, texto e íconos sobre fondos claros.</div></div>
+    </div>
+
+    <h3>Tabla de color</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Color</th>
+          <th>HEX aproximado</th>
+          <th>Dónde aparece en el logo</th>
+          <th>Uso sugerido</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Turquesa</td><td>#19A0A1</td><td>Letra C exterior</td><td>Color principal de marca</td></tr>
+        <tr><td>Naranja coral</td><td>#FF8F50</td><td>Figura interior</td><td>Ilustraciones y destacados</td></tr>
+        <tr><td>Amarillo sol</td><td>#F7D24B</td><td>Centro del sol</td><td>Acentos visuales</td></tr>
+        <tr><td>Amarillo dorado</td><td>#F4C34C</td><td>Rayos del sol</td><td>Detalles secundarios</td></tr>
+        <tr><td>Verde petróleo oscuro</td><td>#143F3F</td><td>Ojos y sonrisa</td><td>Títulos, texto e íconos sobre fondos claros</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Fondos de apoyo en la web</h3>
+    <ul>
+      <li>Fondo de página: <code>#FFF9F0</code></li>
+      <li>Bandas turquesa claras: <code>#C9EBEA</code> y <code>#D4F0EF</code></li>
+      <li>Texto secundario: <code>#3F6666</code></li>
+    </ul>
+
+    <h2>3. Tipografía</h2>
+    <p>Camilapp usa dos familias de Google Fonts. Los archivos están en la carpeta <code>fuentes</code>.</p>
+
+    <h3>Fraunces</h3>
+    <p>Tipografía de títulos y marca. Serif cálida, con peso 500 y 700.</p>
+    <p class="sample-title">Camilapp</p>
+    <p class="sample-sub">Camila te propone. Tú decides.</p>
+    <ul>
+      <li>Nombre de marca en el encabezado: Fraunces 700, 26 px.</li>
+      <li>Título principal: Fraunces 700.</li>
+      <li>Subtítulos: Fraunces 500 o 700.</li>
+      <li>Archivo local: <code>fuentes/Fraunces-Variable.ttf</code></li>
+    </ul>
+
+    <h3>DM Sans</h3>
+    <p>Tipografía de texto, menú, botones y formularios. Pesos 400, 500 y 700.</p>
+    <p class="sample-body">Hay días en que tienes energía para abordar lo más difícil. Otros, te cuesta hasta decidir por dónde empezar.</p>
+    <ul>
+      <li>Cuerpo de texto: DM Sans 400, 17 px.</li>
+      <li>Menú y enlaces: DM Sans 500.</li>
+      <li>Botones: DM Sans 700.</li>
+      <li>Archivo local: <code>fuentes/DMSans-Variable.ttf</code></li>
+    </ul>
+
+    <h3>Combinación</h3>
+    <p>Los títulos van en Fraunces y verde petróleo. El texto corrido va en DM Sans. El lema de marca puede ir en Fraunces y naranja coral.</p>
+
+    <h2>4. Archivos de esta carpeta</h2>
+    <ul>
+      <li><code>Guia-de-marca-Camilapp.html</code>: este documento.</li>
+      <li><code>logo/</code>: versiones del logo.</li>
+      <li><code>fuentes/</code>: Fraunces, DM Sans y sus licencias OFL.</li>
+    </ul>
+  </main>
+</body>
+</html>

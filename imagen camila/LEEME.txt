@@ -1,0 +1,8 @@
+Carpeta: imagen camila
+
+Contenido
+- Guia-de-marca-Camilapp.html  Documento con logo, tipografia y colores.
+- logo/                        Versiones del logo de Camilapp.
+- fuentes/                     Fraunces y DM Sans, mas las licencias.
+
+Abre Guia-de-marca-Camilapp.html en el navegador para ver la guia.

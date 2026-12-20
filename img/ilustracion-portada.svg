@@ -1,47 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 470"><style>.ln{fill:none;stroke:#241a7a;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}.sk{stroke:#241a7a;stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 470"><style>.ln{fill:none;stroke:#143f3f;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}.sk{stroke:#143f3f;stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round}</style>
         <!-- backdrop blob -->
-        <path d="M70 250c-30-90 40-190 150-200 110-10 230 40 250 140 20 100-40 200-160 220-120 20-210-60-240-160z" fill="#fff5e9"/>
+        <path d="M70 250c-30-90 40-190 150-200 110-10 230 40 250 140 20 100-40 200-160 220-120 20-210-60-240-160z" fill="#fff9f0"/>
         <!-- moon & sun -->
-        <g class="float"><path d="M92 70a42 42 0 1 0 50 58 34 34 0 1 1-50-58z" fill="#241a7a"/></g>
-        <circle cx="440" cy="78" r="26" fill="#ffd25e" class="sk"/>
-        <g class="ln" stroke-width="3"><path d="M440 36v-12M440 132v-12M398 78h-12M494 78h-12M410 48l-8-8M478 116l-8-8M470 48l8-8M402 116l8-8"/></g>
+        <g class="float"><path d="M92 70a42 42 0 1 0 50 58 34 34 0 1 1-50-58z" fill="#143f3f"/></g>
+        <circle cx="440" cy="78" r="26" fill="#f7d24b" class="sk"/>
+        <g class="ln" stroke="#f4c34c" stroke-width="3" style="stroke:#f4c34c"><path d="M440 36v-12M440 132v-12M398 78h-12M494 78h-12M410 48l-8-8M478 116l-8-8M470 48l8-8M402 116l8-8"/></g>
         <!-- agenda -->
         <g transform="rotate(-6 230 300)">
           <path d="M70 230h160v190H70z" fill="#fff" class="sk"/>
           <path d="M230 230h160v190H230z" fill="#fff" class="sk"/>
           <path d="M70 420h320" class="ln"/>
-          <path d="M326 226v70l14-12 14 12v-70" fill="#ec3f8c" class="sk"/>
+          <path d="M326 226v70l14-12 14 12v-70" fill="#ff8f50" class="sk"/>
           <g class="ln" stroke-width="3">
-            <rect x="92" y="262" width="16" height="16" rx="3" fill="#25c7bd"/><path d="M95 270l4 5 8-10"/><path d="M120 270h86"/>
+            <rect x="92" y="262" width="16" height="16" rx="3" fill="#19a0a1"/><path d="M95 270l4 5 8-10"/><path d="M120 270h86"/>
             <rect x="92" y="298" width="16" height="16" rx="3"/><path d="M120 306h70"/>
             <rect x="92" y="334" width="16" height="16" rx="3"/><path d="M120 342h80"/>
             <rect x="92" y="370" width="16" height="16" rx="3"/><path d="M120 378h56"/>
             <path d="M254 320h110M254 350h90M254 380h104"/>
           </g>
           <!-- little heart sticker -->
-          <path d="M282 270c-8-12-26-4-18 10l18 16 18-16c8-14-10-22-18-10z" fill="#ec3f8c" class="sk" stroke-width="3"/>
-          <g fill="#241a7a"><circle cx="230" cy="250" r="5"/><circle cx="230" cy="290" r="5"/><circle cx="230" cy="330" r="5"/><circle cx="230" cy="370" r="5"/><circle cx="230" cy="410" r="5"/></g>
+          <path d="M282 270c-8-12-26-4-18 10l18 16 18-16c8-14-10-22-18-10z" fill="#ff8f50" class="sk" stroke-width="3"/>
+          <g fill="#143f3f"><circle cx="230" cy="250" r="5"/><circle cx="230" cy="290" r="5"/><circle cx="230" cy="330" r="5"/><circle cx="230" cy="370" r="5"/><circle cx="230" cy="410" r="5"/></g>
         </g>
         <!-- phone -->
         <g transform="rotate(8 410 270)">
-          <rect x="356" y="160" width="118" height="214" rx="22" fill="#241a7a"/>
+          <rect x="356" y="160" width="118" height="214" rx="22" fill="#143f3f"/>
           <rect x="366" y="176" width="98" height="184" rx="14" fill="#fff"/>
-          <rect x="376" y="192" width="64" height="26" rx="12" fill="#c9f1ec"/>
-          <rect x="398" y="228" width="56" height="26" rx="12" fill="#ec3f8c"/>
-          <rect x="376" y="264" width="72" height="40" rx="12" fill="#c9f1ec"/>
-          <g fill="#241a7a"><circle cx="392" cy="205" r="3"/><circle cx="403" cy="205" r="3"/><circle cx="414" cy="205" r="3"/></g>
+          <rect x="376" y="192" width="64" height="26" rx="12" fill="#d4f0ef"/>
+          <rect x="398" y="228" width="56" height="26" rx="12" fill="#ff8f50"/>
+          <rect x="376" y="264" width="72" height="40" rx="12" fill="#d4f0ef"/>
+          <g fill="#143f3f"><circle cx="392" cy="205" r="3"/><circle cx="403" cy="205" r="3"/><circle cx="414" cy="205" r="3"/></g>
         </g>
         <!-- mug -->
-        <path d="M60 330h66v62c0 14-12 24-33 24s-33-10-33-24z" fill="#ec3f8c" class="sk"/>
+        <path d="M60 330h66v62c0 14-12 24-33 24s-33-10-33-24z" fill="#ff8f50" class="sk"/>
         <path d="M126 346c22-2 24 34 0 34" class="ln"/>
         <path d="M80 312c-8-12 8-16 0-30M102 312c-8-12 8-16 0-30" class="ln" stroke-width="3"/>
         <!-- sprig -->
         <path d="M470 430c-10-50-6-90 10-130" class="ln"/>
-        <path d="M474 380c-22-4-34-18-34-34 20 2 32 14 34 34zM478 340c18-8 26-22 24-40-18 6-26 20-24 40z" fill="#25c7bd" class="sk" stroke-width="3"/>
+        <path d="M474 380c-22-4-34-18-34-34 20 2 32 14 34 34zM478 340c18-8 26-22 24-40-18 6-26 20-24 40z" fill="#19a0a1" class="sk" stroke-width="3"/>
         <!-- sparkles -->
-        <g fill="#ec3f8c" class="sk" stroke-width="2.5">
+        <g fill="#ff8f50" class="sk" stroke-width="2.5">
           <path d="M300 60l7 20 20 7-20 7-7 20-7-20-20-7 20-7z"/>
         </g>
-        <path d="M190 120l5 14 14 5-14 5-5 14-5-14-14-5 14-5z" fill="#241a7a"/>
-        <path d="M30 200l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#25c7bd"/>
+        <path d="M190 120l5 14 14 5-14 5-5 14-5-14-14-5 14-5z" fill="#143f3f"/>
+        <path d="M30 200l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#19a0a1"/>
       </svg>
