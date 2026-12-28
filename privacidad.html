@@ -63,11 +63,15 @@ a{color:var(--ink);font-weight:500}
 ul{padding-left:1.2em}
 footer{background:var(--ink);color:#e7f4f4;padding:28px max(5vw,18px);text-align:center;font-size:15px}
 footer a{color:#fff}
+a:focus-visible{outline:3px solid #143f3f;outline-offset:3px}
+.skip{position:absolute;left:12px;top:-52px;z-index:40;background:#143f3f;color:#fff;padding:10px 14px;border-radius:10px;font-weight:700;text-decoration:none}
+.skip:focus{top:12px}
 </style>
 </head>
 <body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
 <header><a href="/"><img src="img/logo-camilapp.png" alt="" width="40" height="40">Camilapp</a></header>
-<main>
+<main id="contenido">
   <h1>Aviso de privacidad de Camilapp</h1>
   <p>En este sitio Camilapp solo te pide tu correo, y lo usa únicamente para escribirte sobre el piloto. No lo vende ni lo comparte con fines comerciales. Puedes pedir que lo borremos cuando quieras.</p>
   <p class="date">Última actualización: 11 de diciembre de 2026</p>

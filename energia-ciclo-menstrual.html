@@ -159,6 +159,8 @@ figure img{display:block;width:100%;height:auto;border:3px solid var(--ink);bord
 figcaption,.src{color:var(--muted);font-size:14px;margin-top:8px}
 .btn{display:inline-flex;align-items:center;min-height:50px;padding:12px 24px;border-radius:999px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none}
 a:focus-visible,summary:focus-visible{outline:3px solid #143f3f;outline-offset:3px}
+.skip{position:absolute;left:12px;top:-52px;z-index:40;background:#143f3f;color:#fff;padding:10px 14px;border-radius:10px;font-weight:700;text-decoration:none}
+.skip:focus{top:12px}
 .crumb{font-size:14px;margin:0 0 16px}
 .note{border-left:4px solid #19a0a1;padding:2px 0 2px 14px;margin:16px 0}
 .related{padding-left:1.2em}
@@ -166,8 +168,9 @@ a:focus-visible,summary:focus-visible{outline:3px solid #143f3f;outline-offset:3
 </style>
 </head>
 <body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
 <header><a href="/"><img src="img/logo-camilapp.png" alt="" width="40" height="40">Camilapp</a></header>
-<main>
+<main id="contenido">
   <article>
   <nav class="crumb" aria-label="Miga de pan"><a href="/">Camilapp</a> · Artículo</nav>
   <h1>¿En qué fase del ciclo menstrual tengo más energía?</h1>
@@ -272,10 +275,11 @@ a:focus-visible,summary:focus-visible{outline:3px solid #143f3f;outline-offset:3
 
   <h2>Artículos relacionados</h2>
   <ul class="related">
-    <li><a href="/#dia-1">¿Qué significa «día 1» de tu ciclo?</a></li>
-    <li><a href="/#cansancio">¿Cansada antes de la regla? Cómo saber si se repite</a></li>
-    <li><a href="/#poca-energia">Hoy tengo poca energía. ¿Por dónde empiezo?</a></li>
-    <li><a href="/#perimenopausia">Perimenopausia: qué puedo observar cuando cambia mi ciclo</a></li>
+    <li><a href="aprende.html">Aprende con Camila</a></li>
+    <li><a href="dia-1-ciclo-menstrual.html">¿Qué significa «día 1» de tu ciclo?</a></li>
+    <li><a href="cansancio-antes-de-la-regla.html">¿Cansada antes de la regla? Cómo saber si se repite</a></li>
+    <li><a href="poca-energia-organizar-el-dia.html">Hoy tengo poca energía. ¿Por dónde empiezo?</a></li>
+    <li><a href="perimenopausia-ciclo-menstrual.html">Perimenopausia: qué puedo observar cuando cambia mi ciclo</a></li>
   </ul>
 
   <h2 id="fuentes">Bibliografía</h2>
