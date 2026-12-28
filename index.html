@@ -135,7 +135,8 @@ nav .btn{min-height:44px;padding:8px 18px;font-size:15px}
 .read:nth-child(even){background:#fff6ec}
 .read h3{grid-column:1/-1;display:flex;gap:14px;align-items:baseline;font-size:clamp(23px,2.3vw,30px);font-weight:700;margin:0}
 .read p{font-size:16px}
-.src{font-size:13px;color:var(--muted);font-weight:500;white-space:nowrap}
+.src{font-size:13px;color:var(--muted);font-weight:500}
+.src a{color:inherit}
 .try{background:var(--tealbg);border-radius:22px;padding:20px 22px;align-self:start}
 .try strong{color:var(--ink);font-family:Fraunces,serif;font-size:19px;display:block;margin-bottom:6px}
 .try p:last-child{margin-bottom:0}
@@ -195,7 +196,7 @@ footer p{margin:0}
         <h1>Tu agenda dice qué tienes que hacer. ¿Cómo te sientes para hacerlo?</h1>
       </div>
       <div class="txt-b">
-        <p>Hay días en que tienes energía para abordar lo más difícil. Otros, te cuesta hasta decidir por dónde empezar. Camilapp te ayuda a poner en palabras cómo te sientes y a elegir qué priorizar entre tus pendientes de trabajo y de casa.</p>
+        <p>Hay días en que tienes energía para abordar lo más difícil. Otros, te cuesta hasta decidir por dónde empezar. Camilapp es una app en español para mujeres que te ayuda a poner en palabras cómo te sientes y a elegir qué priorizar entre tus pendientes de trabajo y de casa.</p>
         <p class="motto">Camila te propone. Tú decides.</p>
         <div class="cta">
           <a class="btn" href="#piloto">Quiero participar en el piloto</a>
@@ -318,6 +319,7 @@ footer p{margin:0}
       <h2>¿Y qué tiene que ver mi ciclo con mi agenda?</h2>
       <p>Tu ciclo es una parte de tu historia. También cuentan cómo dormiste, lo que estás viviendo y las responsabilidades que tienes ese día.</p>
       <p>En Camilapp, el punto de partida es lo que tú observas. Tú eliges qué registrar y qué sentido tiene para ti al momento de organizarte.</p>
+      <p>Si te preguntas en qué fase sueles tener más energía, lee <a href="energia-ciclo-menstrual.html">¿en qué fase del ciclo tengo más energía?</a></p>
     </div>
     <div class="flower" aria-label="Lo que influye en tu día: cómo dormiste, lo que estás viviendo, tus responsabilidades y tu ciclo">
       <div class="pet">Cómo dormiste</div>
@@ -343,13 +345,14 @@ footer p{margin:0}
       <a href="#cansancio">¿Cansada antes de la regla?</a>
       <a href="#poca-energia">Poca energía: ¿por dónde empiezo?</a>
       <a href="#perimenopausia">Perimenopausia</a>
+      <a href="energia-ciclo-menstrual.html">¿En qué fase tengo más energía?</a>
     </div>
 
     <div class="reads">
       <article class="read" id="dia-1">
         <h3><span class="num">1</span>¿Qué significa «día 1» de tu ciclo?</h3>
         <div>
-          <p>El día 1 es el primer día de tu menstruación. El ciclo se cuenta desde ese día hasta el día anterior a la siguiente regla. Por eso, cuando te preguntan cuánto dura tu ciclo, necesitas dos fechas de inicio. Los días de sangrado responden a otra pregunta. <span class="src">Fuente: csd.gob.es</span></p>
+          <p>El día 1 es el primer día de tu menstruación. El ciclo se cuenta desde ese día hasta el día anterior a la siguiente regla. Por eso, cuando te preguntan cuánto dura tu ciclo, necesitas dos fechas de inicio. Los días de sangrado responden a otra pregunta. <span class="src">Fuente: <a href="https://www.csd.gob.es/sites/default/files/media/files/2025-12/Guia%20de%20Salud%20de%20la%20Mujer%20Deportista.pdf">Consejo Superior de Deportes</a></span></p>
         </div>
         <div class="try">
           <strong>Pruébalo con un ejemplo</strong>
@@ -361,23 +364,23 @@ footer p{margin:0}
       <article class="read" id="ovulacion">
         <h3><span class="num">2</span>¿Cómo sabe el ovario cuándo liberar un óvulo?</h3>
         <div>
-          <p>Hay una conversación entre el cerebro y los ovarios. Al comenzar el ciclo, la hipófisis, una glándula situada en la base del cerebro, libera una hormona llamada FSH. Esta ayuda a que crezcan los folículos, pequeñas estructuras del ovario que contienen óvulos. A medida que crece, el folículo dominante produce más estradiol, un tipo de estrógeno. <span class="src">Fuente: medicina.uc.cl</span></p>
-          <p>Cuando el estradiol se mantiene alto el tiempo suficiente, la hipófisis responde con un aumento marcado de otra hormona, la LH. Esa señal desencadena la ovulación. Después, el tejido que queda del folículo produce progesterona, que ayuda a preparar el revestimiento del útero para un posible embarazo. <span class="src">Fuente: medicina.uc.cl</span></p>
+          <p>Hay una conversación entre el cerebro y los ovarios. Al comenzar el ciclo, la hipófisis, una glándula situada en la base del cerebro, libera una hormona llamada FSH. Esta ayuda a que crezcan los folículos, pequeñas estructuras del ovario que contienen óvulos. A medida que crece, el folículo dominante produce más estradiol, un tipo de estrógeno. <span class="src">Fuente: <a href="https://medicina.uc.cl/wp-content/uploads/2025/03/Manual-Obstetricia-y-Ginecologi%CC%81a-2025-comprimido.pdf">Escuela de Medicina de la Pontificia Universidad Católica de Chile</a></span></p>
+          <p>Cuando el estradiol se mantiene alto el tiempo suficiente, la hipófisis responde con un aumento marcado de otra hormona, la LH. Esa señal desencadena la ovulación. Después, el tejido que queda del folículo produce progesterona, que ayuda a preparar el revestimiento del útero para un posible embarazo. <span class="src">Fuente: <a href="https://medicina.uc.cl/wp-content/uploads/2025/03/Manual-Obstetricia-y-Ginecologi%CC%81a-2025-comprimido.pdf">Escuela de Medicina de la Pontificia Universidad Católica de Chile</a></span></p>
         </div>
         <div class="try">
           <strong>Una pregunta para recordar lo aprendido</strong>
           <p>¿Qué viene primero, el aumento de LH o la liberación del óvulo?</p>
-          <details><summary>Ver respuesta</summary><p>Primero aumenta la LH. La ovulación ocurre después. <span class="src">Fuente: medicina.uc.cl</span></p></details>
+          <details><summary>Ver respuesta</summary><p>Primero aumenta la LH. La ovulación ocurre después. <span class="src">Fuente: <a href="https://medicina.uc.cl/wp-content/uploads/2025/03/Manual-Obstetricia-y-Ginecologi%CC%81a-2025-comprimido.pdf">Escuela de Medicina de la Pontificia Universidad Católica de Chile</a></span></p></details>
         </div>
       </article>
 
       <article class="read" id="cansancio">
         <h3><span class="num">3</span>«Siempre estoy cansada antes de la regla». ¿Cómo puedo saber si se repite?</h3>
         <div>
-          <p>Empieza por cambiar <em>siempre</em> por una pregunta concreta. Por ejemplo, «¿cómo me sentí por la tarde esta semana?». Elige un momento fácil de recordar, como después de almorzar, y anota una frase. Incluye también los días en que te sientas bien. Así tendrás con qué comparar.</p>
+          <p>Empieza por cambiar <em>siempre</em> por una pregunta concreta. Por ejemplo, «¿cómo me sentí por la tarde esta semana?». Elige un momento fácil de recordar, como después de almorzar, y anota una frase. Incluye también los días en que te sientas bien. Así tendrás con qué comparar. Si quieres comparar todo tu ciclo, lee <a href="energia-ciclo-menstrual.html">en qué fase tienes más energía</a>.</p>
         </div>
         <div class="try">
-          <strong>Prueba Camila</strong>
+          <strong>Pruébalo hoy</strong>
           <p>Después de varios ciclos, vuelve a tus notas. ¿El cansancio aparece cerca de la regla? ¿También aparece después de dormir poco, en otros momentos del mes? Puedes encontrar una coincidencia que merezca atención o descubrir que todavía no hay un patrón claro. Ambas respuestas te sirven.</p>
         </div>
         <div class="tbl">
@@ -398,7 +401,7 @@ footer p{margin:0}
           <p>Son las nueve. A mediodía tu equipo necesita una decisión y en tu lista dice «terminar presentación». Antes de abrir las diapositivas, pregúntate qué necesita saber el equipo para poder decidir. Quizás basta con comparar dos opciones, indicar cuánto cuesta cada una y explicar cuál recomiendas. Ya tienes un primer paso concreto.</p>
         </div>
         <div class="try">
-          <strong>Prueba Camila</strong>
+          <strong>Pruébalo hoy</strong>
           <p>Elige un pendiente que llevas varios días moviendo. Completa esta frase con algo que puedas hacer hoy.</p>
           <p>«Para avanzar, lo primero que puedo hacer es <span class="blank"></span>».</p>
         </div>
@@ -417,7 +420,7 @@ footer p{margin:0}
       <article class="read" id="perimenopausia">
         <h3><span class="num">5</span>Perimenopausia: ¿qué puedo observar cuando cambia mi ciclo?</h3>
         <div>
-          <p>La perimenopausia es la transición hacia la menopausia. Durante esta etapa, las menstruaciones pueden volverse irregulares. Algunas mujeres también experimentan sofocos o sudoración nocturna que interrumpe su descanso. La menopausia se reconoce después de 12 meses consecutivos sin menstruación, cuando no hay otra causa que lo explique. <span class="src">Fuente: espanol.womenshealth.gov</span></p>
+          <p>La perimenopausia es la transición hacia la menopausia. Durante esta etapa, las menstruaciones pueden volverse irregulares. Algunas mujeres también experimentan sofocos o sudoración nocturna que interrumpe su descanso. La menopausia se reconoce después de 12 meses consecutivos sin menstruación, cuando no hay otra causa que lo explique. <span class="src">Fuente: <a href="https://espanol.womenshealth.gov/img/hhswomenshealth/hoja_de_datos_menopausia.pdf">Oficina para la Salud de la Mujer</a></span></p>
           <p>Si lo que más te afecta es dormir mal, puedes empezar por ahí. Una nota como «el martes me desperté dos veces con calor y al día siguiente tuve que hacer una pausa a media mañana» describe qué ocurrió y cómo influyó en tu día. También te da un ejemplo concreto para conversar con tu matrona o ginecóloga.</p>
         </div>
         <div class="try">
