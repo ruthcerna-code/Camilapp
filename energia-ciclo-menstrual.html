@@ -98,6 +98,14 @@ if(/^(localhost|127\.0\.0\.1)$/.test(location.hostname)){
       "mainEntity": [
         {
           "@type": "Question",
+          "name": "¿En qué fase del ciclo menstrual tengo más energía?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La fase folicular, que va del final de la regla a la ovulación, es la que más suele asociarse con tener energía. Aun así, no hay una fase que sea la mejor para todas: también influyen cómo dormiste, el estrés y tu salud. Para saber cuál es la tuya, anota tu energía del 1 al 5 durante al menos un ciclo completo y compara el promedio de cada fase."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "¿La ovulación es el momento de más energía?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -140,13 +148,31 @@ h1,h2{font-family:Fraunces,Georgia,serif;color:var(--ink);line-height:1.1;letter
 h1{font-size:clamp(32px,4vw,46px);margin:0 0 .3em}
 h2{font-size:clamp(21px,2.2vw,26px);margin:1.8em 0 .4em}
 .date{color:var(--muted);font-size:15px}
-.box{background:var(--tealbg);border-radius:22px;padding:18px 22px;margin:22px 0}
+.box{background:#f4c34c;border-radius:22px;padding:18px 22px;margin:22px 0}
 a{color:var(--ink);font-weight:500;overflow-wrap:anywhere;word-break:break-word}
 ul{padding-left:1.2em}
 footer{background:var(--ink);color:#e7f4f4;padding:28px max(5vw,18px);text-align:center;font-size:15px}
 footer a{color:#fff}
 h3{font:700 19px/1.25 Fraunces,Georgia,serif;margin:1.4em 0 .3em}
 .lead{font-size:19px}
+.pregunta{font:700 clamp(22px,3vw,28px)/1.25 Fraunces,Georgia,serif;color:var(--ink);margin:1.3em 0 .35em}
+.mark{background:linear-gradient(transparent 58%,#f4c34c 58%,#f4c34c 88%,transparent 88%);box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.demo{margin:8px 0 18px}
+.demo-intro{margin:0 0 12px}
+.phone{background:var(--ink);border-radius:28px;padding:8px;max-width:420px;width:100%;box-shadow:6px 6px 0 #19a0a1}
+.screen{background:#fff;border-radius:22px;padding:16px 14px 20px;display:flex;flex-direction:column;gap:12px}
+.top{display:flex;align-items:center;gap:10px;padding-bottom:12px;border-bottom:1.5px solid #e4eeee;font-weight:700;color:var(--ink)}
+.top small{display:block;font-weight:400;color:var(--muted);font-size:13px}
+.av{width:38px;height:38px;border-radius:50%;background:var(--cream);display:grid;place-items:center;flex:none;border:2.5px solid var(--ink);overflow:hidden}
+.av img{width:30px;height:30px;object-fit:contain;display:block}
+.msg{max-width:92%;padding:11px 15px;border-radius:20px;font-size:16px;line-height:1.45}
+.msg b{display:block;font-size:13px;margin-bottom:2px}
+.me{align-self:flex-end;background:var(--hot);color:var(--ink);border-bottom-right-radius:6px}
+.cam{align-self:flex-start;background:var(--tealbg);color:var(--text);border-bottom-left-radius:6px}
+.fase{align-self:stretch;background:var(--cream);border:2px solid var(--ink);border-radius:16px;padding:12px 14px}
+.fase span{display:block;font-size:13px;font-weight:700;color:var(--muted)}
+.fase strong{display:block;font:700 22px/1.2 Fraunces,Georgia,serif;color:var(--ink);margin:2px 0 4px}
+.fase small{display:block;color:var(--muted);font-size:14px;line-height:1.4}
 .tbl{overflow-x:auto;margin:18px 0 8px}
 table{border-collapse:collapse;width:100%;font-size:16px;background:#fff}
 th{background:var(--ink);color:#fff;text-align:left;padding:10px 14px}
@@ -173,12 +199,31 @@ a:focus-visible,summary:focus-visible{outline:3px solid #143f3f;outline-offset:3
 <main id="contenido">
   <article>
   <nav class="crumb" aria-label="Miga de pan"><a href="/">Camilapp</a> · Artículo</nav>
-  <h1>¿En qué fase del ciclo menstrual tengo más energía?</h1>
+  <h1><span class="mark">¿En qué fase del ciclo menstrual tengo más energía?</span></h1>
   <p class="date">Por Beatriz Cerna, creadora de Camilapp · Publicado el <time datetime="2026-12-27">27 de diciembre de 2026</time> · Actualizado el <time datetime="2026-12-27">27 de diciembre de 2026</time></p>
 
   <p class="lead">La fase folicular, que va del final de la regla a la ovulación, es la que más suele asociarse con tener energía. Aun así, no hay una fase que sea la mejor para todas: también influyen cómo dormiste, el estrés y tu salud. Para saber cuál es la tuya, anota tu energía del 1 al 5 durante al menos un ciclo completo y compara el promedio de cada fase.</p>
 
+  <section class="experiencia" aria-label="Ejemplo de la experiencia">
+  <p class="pregunta"><span class="mark">¿En qué fase del ciclo menstrual tengo más energía?</span></p>
+  <div class="demo">
+    <p class="demo-intro">En este ejemplo, le preguntas a Camila en qué fase estás y ella te la muestra con tus registros.</p>
+    <div class="phone" role="group" aria-label="Ejemplo de conversación con Camila">
+      <div class="screen">
+        <div class="top"><span class="av"><img src="img/logo-camilapp.png" alt="" width="30" height="30"></span><span>Camila<small>Tu compañera para organizar el día</small></span></div>
+        <div class="msg me"><b>Tú</b>«¿En qué fase del ciclo estoy hoy?»</div>
+        <div class="msg cam"><b>Camila</b>«Según las fechas que anotaste, hoy estás en la fase folicular, día 8. Te la muestro aquí.»</div>
+        <div class="fase">
+          <span>Fase estimada</span>
+          <strong>Folicular · día 8</strong>
+          <small>En estos registros de ejemplo, esta fase es donde anotaste más energía. Es una estimación, no un diagnóstico.</small>
+        </div>
+      </div>
+    </div>
+    <p class="src">Ejemplo visual con datos simulados.</p>
+  </div>
   <p>Soy la creadora de Camilapp y lidero equipos de tecnología. Como profesional, para mí es importante conocer mi cuerpo y mi ciclo frente a las exigencias propias de ese trabajo.</p>
+  </section>
 
   <h2>¿Cómo suele cambiar la energía en cada fase?</h2>
   <h3>Qué indica la evidencia disponible</h3>
@@ -266,6 +311,8 @@ a:focus-visible,summary:focus-visible{outline:3px solid #143f3f;outline-offset:3
   <p><a class="btn" href="/#piloto">Quiero participar en el piloto</a></p>
 
   <h2>Preguntas frecuentes</h2>
+  <h3><span class="mark">¿En qué fase del ciclo menstrual tengo más energía?</span></h3>
+  <p>La fase folicular, que va del final de la regla a la ovulación, es la que más suele asociarse con tener energía. Aun así, no hay una fase que sea la mejor para todas: también influyen cómo dormiste, el estrés y tu salud. Para saber cuál es la tuya, anota tu energía del 1 al 5 durante al menos un ciclo completo y compara el promedio de cada fase.</p>
   <h3>¿La ovulación es el momento de más energía?</h3>
   <p>Puede serlo para ti, pero no es una regla. Muchas páginas la señalan como el punto más alto, y en el estudio de 2026 citado arriba el vigor promedio más alto estuvo en la fase folicular, no en la ovulación.</p>
   <h3>¿Por qué tengo menos energía antes de la regla?</h3>

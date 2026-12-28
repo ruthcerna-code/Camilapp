@@ -71,6 +71,7 @@ if(/^(localhost|127\.0\.0\.1)$/.test(location.hostname)){
         {"@type": "Question", "name": "¿Qué es Camilapp?", "acceptedAnswer": {"@type": "Answer", "text": "Camilapp es una app de productividad y bienestar femenino con inteligencia artificial que te ayuda a comprender tus ritmos, reconocer cómo te sientes y organizar tus actividades cotidianas según tu energía."}},
         {"@type": "Question", "name": "¿Camilapp es un calendario menstrual?", "acceptedAnswer": {"@type": "Answer", "text": "No. Un calendario menstrual suele centrarse en fechas y síntomas. Camilapp también busca ayudarte a reconocer patrones de energía y emociones, y a organizar el día de manera consciente."}},
         {"@type": "Question", "name": "¿Cómo se relacionan las hormonas con la productividad?", "acceptedAnswer": {"@type": "Answer", "text": "Algunas mujeres notan cambios de energía, ánimo o concentración a lo largo del ciclo u otras etapas hormonales. Eso no ocurre igual en todas, y no existe una fase universalmente más productiva."}},
+        {"@type": "Question", "name": "¿En qué fase del ciclo menstrual tengo más energía?", "acceptedAnswer": {"@type": "Answer", "text": "La fase folicular suele asociarse con más energía, pero no en todas las mujeres. También influyen el sueño, el estrés y tu salud. La guía completa está en el artículo de Camilapp sobre energía y ciclo menstrual."}},
         {"@type": "Question", "name": "¿Cómo utiliza Camilapp la inteligencia artificial?", "acceptedAnswer": {"@type": "Answer", "text": "La inteligencia artificial está pensada para proponerte un siguiente paso a partir de lo que tú registres y autorices. Camila te propone. Tú decides. Esa función se está desarrollando en el piloto."}},
         {"@type": "Question", "name": "¿Puedo utilizar Camilapp durante la perimenopausia?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Puedes leer las guías educativas, incluida la de perimenopausia, y dejar tu correo para el piloto. Camilapp no diagnostica la perimenopausia ni reemplaza una consulta de salud."}},
         {"@type": "Question", "name": "¿Puedo utilizar Camilapp si no tengo un ciclo regular?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Puedes observar tu energía, tu sueño y tu ánimo aunque tu ciclo no sea regular."}},
@@ -156,6 +157,12 @@ nav .btn{display:none}
 .ln{fill:none;stroke:var(--ink);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
 .sk{stroke:var(--ink);stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round}
 .ex .wrap{display:grid;gap:18px;align-items:center}
+.ex .pregunta{font:700 clamp(22px,2.4vw,28px)/1.25 Fraunces,Georgia,serif;color:var(--ink);margin:0 0 .55em}
+.ex .mark{background:linear-gradient(transparent 58%,#f4c34c 58%,#f4c34c 88%,transparent 88%);box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.fase{align-self:stretch;background:#f4c34c;border:2px solid var(--ink);border-radius:16px;padding:12px 14px;color:var(--ink)}
+.fase span{display:block;font-size:13px;font-weight:700}
+.fase strong{display:block;font:700 22px/1.2 Fraunces,Georgia,serif;margin:2px 0 4px}
+.fase small{display:block;font-size:14px;line-height:1.4}
 .tag{display:inline-block;background:var(--tealbg);color:var(--ink);font-weight:700;font-size:14px;border-radius:999px;padding:4px 14px;margin-bottom:14px}
 .phone{background:var(--ink);border-radius:28px;padding:8px;max-width:420px;width:100%;box-shadow:6px 6px 0 var(--teal);justify-self:center}
 .screen{background:#fff;border-radius:22px;padding:16px 14px 20px;display:flex;flex-direction:column;gap:12px}
@@ -292,16 +299,21 @@ footer nav{display:flex;flex-wrap:wrap;gap:10px 16px}
     <div>
       <span class="tag">Ejemplo de la experiencia</span>
       <h2>Así se ve un día con Camila</h2>
-      <p>Esta conversación es un ejemplo. Camila pregunta antes de sugerir, y la decisión final siempre es tuya.</p>
+      <p class="pregunta"><span class="mark">¿En qué fase del ciclo menstrual tengo más energía?</span></p>
+      <p>En este ejemplo, le preguntas a Camila en qué fase estás y ella te la muestra con tus registros. La decisión final siempre es tuya.</p>
       <p>El registro y las sugerencias con inteligencia artificial se están desarrollando en el piloto. Hoy puedes leer las guías y dejar tu correo.</p>
+      <p><a class="btn" href="energia-ciclo-menstrual.html">Quiero saber más</a></p>
     </div>
     <div class="phone" role="group" aria-label="Ejemplo de conversación con Camila">
       <div class="screen">
         <div class="top"><span class="av"><img src="img/logo-camilapp.png" alt="" width="30" height="30"></span><span>Camila<small>Tu compañera para organizar el día</small></span></div>
-        <div class="msg me"><b>Tú</b>«Dormí mal, tengo una reunión a las diez y todavía me falta preparar una presentación. También tengo varios correos pendientes. ¿Por dónde empiezo?»</div>
-        <div class="msg cam"><b>Camila</b>«¿La presentación es para la reunión de las diez?»</div>
-        <div class="msg me"><b>Tú</b>«Sí, solo necesito mostrar el avance y pedir una decisión».</div>
-        <div class="msg cam"><b>Camila</b>«Entonces, ¿qué te parece empezar por dos diapositivas? Una con el avance y otra con la decisión que necesitas. Después de la reunión puedes revisar los correos con más calma».</div>
+        <div class="msg me"><b>Tú</b>«¿En qué fase del ciclo estoy hoy?»</div>
+        <div class="msg cam"><b>Camila</b>«Según las fechas que anotaste, hoy estás en la fase folicular. Te la muestro aquí.»</div>
+        <div class="fase">
+          <span>Fase estimada</span>
+          <strong>Folicular · día 8</strong>
+          <small>En estos registros de ejemplo, esta fase es donde anotaste más energía. Es una estimación, no un diagnóstico.</small>
+        </div>
       </div>
     </div>
   </div>
@@ -490,6 +502,11 @@ footer nav{display:flex;flex-wrap:wrap;gap:10px 16px}
     <details>
       <summary><h3>¿Cómo se relacionan las hormonas con la productividad?</h3></summary>
       <p>Algunas mujeres notan cambios de energía, ánimo o concentración a lo largo del ciclo u otras etapas hormonales. Eso no ocurre igual en todas, y no existe una fase universalmente más productiva. El sueño, el estrés y la carga de trabajo también influyen. <span class="edu">Fuente: <a href="https://helloclue.com/es/ciencia/especialistas-responden/puede-el-seguimiento-del-ciclo-menstrual-ayudarte-a-aumentar-tu-productividad">Clue</a></span></p>
+    </details>
+    <details>
+      <summary><h3>¿En qué fase del ciclo menstrual tengo más energía?</h3></summary>
+      <p>La fase folicular suele asociarse con más energía, pero no en todas las mujeres. También influyen el sueño, el estrés y tu salud.</p>
+      <p><a class="btn" href="energia-ciclo-menstrual.html">Quiero saber más</a></p>
     </details>
     <details>
       <summary><h3>¿Cómo utiliza Camilapp la inteligencia artificial?</h3></summary>
