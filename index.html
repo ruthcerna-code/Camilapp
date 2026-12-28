@@ -122,11 +122,12 @@ nav .btn{display:none}
 .hero{background:var(--pink);padding-top:12px;padding-bottom:16px}
 .hero .wrap{display:grid;gap:16px}
 .hero h1{max-width:18ch}
+.hero h1 .mark{background:linear-gradient(transparent 62%,#f4c34c 62%,#f4c34c 88%,transparent 88%);box-decoration-break:clone;-webkit-box-decoration-break:clone;white-space:nowrap}
 .hero .emotion{font:500 clamp(18px,4.6vw,24px)/1.3 Fraunces,Georgia,serif;color:var(--ink);margin:0 0 .55em}
 .hero .lead{margin:0 0 .8em}
 .hero .motto{font:700 20px/1.2 Fraunces,Georgia,serif;color:var(--ink);margin:0 0 .8em}
 .cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px}
-.art svg{width:100%;height:auto;display:block;max-width:240px;margin-inline:auto}
+.art svg,.art picture,.art img{width:100%;height:auto;display:block;max-width:280px;margin-inline:auto}
 .topics,.cards,.steps{display:grid;gap:14px;margin-top:20px}
 .topic,.card{background:#fff;border:1.5px solid #143f3f33;border-radius:20px;padding:18px;box-shadow:0 8px 20px #143f3f0d}
 .topic h3,.card h3{margin:0 0 .4em}
@@ -205,10 +206,20 @@ footer nav{display:flex;flex-wrap:wrap;gap:10px 16px}
 }
 @media (min-width:901px){
   .hero .wrap,.ex .wrap,.pilot .wrap,.purpose .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:36px}
+  .hero{position:relative;overflow:visible;padding-top:8px;padding-bottom:0}
+  .hero .wrap{grid-template-columns:minmax(280px,500px) minmax(0,1fr);align-items:center;min-height:520px;gap:12px}
+  .hero .txt{position:relative;z-index:2;padding:4px 0 28px}
   .hero h1{font-size:clamp(40px,3.4vw,52px);max-width:16ch}
-  .art svg{max-width:420px}
+  .art{position:absolute;right:0;top:auto;bottom:-34px;width:min(57vw,820px);z-index:1;pointer-events:none}
+  .art svg,.art picture,.art img{max-width:none;width:100%}
+  .wave{position:relative;z-index:2}
   .topics.three,.steps{grid-template-columns:repeat(3,minmax(0,1fr))}
   .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (min-width:901px) and (max-width:1199px){
+  .hero .wrap{grid-template-columns:minmax(250px,430px) minmax(0,1fr);min-height:480px}
+  .hero h1{font-size:clamp(34px,3.6vw,42px);max-width:15ch}
+  .art{width:min(48vw,500px);bottom:-22px}
 }
 @media (min-width:1024px){
   .menu-toggle{display:none}
@@ -223,6 +234,9 @@ footer nav{display:flex;flex-wrap:wrap;gap:10px 16px}
 }
 @media (min-width:1280px){
   .band{padding:56px 32px}
+}
+@media (min-width:1600px){
+  .art{width:900px;right:max(32px,calc((100vw - 1520px)/2));bottom:-40px}
 }
 </style>
 </head>
@@ -252,7 +266,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:10px 16px}
 <section class="band hero" id="inicio">
   <div class="wrap">
     <div class="txt">
-      <h1>Organiza tu día según tu energía con inteligencia artificial</h1>
+      <h1>Organiza tu día según <span class="mark">tu energía con</span> inteligencia artificial</h1>
       <p class="emotion">Tu agenda dice qué tienes que hacer. ¿Cómo te sientes para hacerlo?</p>
       <p class="lead">Camilapp es una app de productividad y bienestar femenino que utiliza inteligencia artificial para ayudarte a comprender cómo te sientes, reconocer tus ritmos y organizar tus actividades cotidianas.</p>
       <p class="motto">Camila te propone. Tú decides.</p>
@@ -261,44 +275,12 @@ footer nav{display:flex;flex-wrap:wrap;gap:10px 16px}
         <a class="link" href="#como-funciona" data-track="cta-como-funciona">Descubre cómo funciona</a>
       </div>
     </div>
-    <div class="art" role="img" aria-label="Ilustración de una agenda abierta, un teléfono con una conversación, una taza, la luna y el sol.">
-      <svg viewBox="18 16 486 430" aria-hidden="true">
-        <path d="M70 250c-30-90 40-190 150-200 110-10 230 40 250 140 20 100-40 200-160 220-120 20-210-60-240-160z" fill="#fff9f0"/>
-        <g class="float"><path d="M92 70a42 42 0 1 0 50 58 34 34 0 1 1-50-58z" fill="#143f3f"/></g>
-        <circle cx="440" cy="78" r="26" fill="#f7d24b" class="sk"/>
-        <g class="ln" stroke="#f4c34c" stroke-width="3" style="stroke:#f4c34c"><path d="M440 36v-12M440 132v-12M398 78h-12M494 78h-12M410 48l-8-8M478 116l-8-8M470 48l8-8M402 116l8-8"/></g>
-        <g transform="rotate(-6 230 300)">
-          <path d="M70 230h160v190H70z" fill="#fff" class="sk"/>
-          <path d="M230 230h160v190H230z" fill="#fff" class="sk"/>
-          <path d="M70 420h320" class="ln"/>
-          <path d="M326 226v70l14-12 14 12v-70" fill="#ff8f50" class="sk"/>
-          <g class="ln" stroke-width="3">
-            <rect x="92" y="262" width="16" height="16" rx="3" fill="#19a0a1"/><path d="M95 270l4 5 8-10"/><path d="M120 270h86"/>
-            <rect x="92" y="298" width="16" height="16" rx="3"/><path d="M120 306h70"/>
-            <rect x="92" y="334" width="16" height="16" rx="3"/><path d="M120 342h80"/>
-            <rect x="92" y="370" width="16" height="16" rx="3"/><path d="M120 378h56"/>
-            <path d="M254 320h110M254 350h90M254 380h104"/>
-          </g>
-          <path d="M282 270c-8-12-26-4-18 10l18 16 18-16c8-14-10-22-18-10z" fill="#ff8f50" class="sk" stroke-width="3"/>
-          <g fill="#143f3f"><circle cx="230" cy="250" r="5"/><circle cx="230" cy="290" r="5"/><circle cx="230" cy="330" r="5"/><circle cx="230" cy="370" r="5"/><circle cx="230" cy="410" r="5"/></g>
-        </g>
-        <g transform="rotate(8 410 270)">
-          <rect x="356" y="160" width="118" height="214" rx="22" fill="#143f3f"/>
-          <rect x="366" y="176" width="98" height="184" rx="14" fill="#fff"/>
-          <rect x="376" y="192" width="64" height="26" rx="12" fill="#d4f0ef"/>
-          <rect x="398" y="228" width="56" height="26" rx="12" fill="#ff8f50"/>
-          <rect x="376" y="264" width="72" height="40" rx="12" fill="#d4f0ef"/>
-          <g fill="#143f3f"><circle cx="392" cy="205" r="3"/><circle cx="403" cy="205" r="3"/><circle cx="414" cy="205" r="3"/></g>
-        </g>
-        <path d="M60 330h66v62c0 14-12 24-33 24s-33-10-33-24z" fill="#ff8f50" class="sk"/>
-        <path d="M126 346c22-2 24 34 0 34" class="ln"/>
-        <path d="M80 312c-8-12 8-16 0-30M102 312c-8-12 8-16 0-30" class="ln" stroke-width="3"/>
-        <path d="M470 430c-10-50-6-90 10-130" class="ln"/>
-        <path d="M474 380c-22-4-34-18-34-34 20 2 32 14 34 34zM478 340c18-8 26-22 24-40-18 6-26 20-24 40z" fill="#19a0a1" class="sk" stroke-width="3"/>
-        <g fill="#ff8f50" class="sk" stroke-width="2.5"><path d="M300 60l7 20 20 7-20 7-7 20-7-20-20-7 20-7z"/></g>
-        <path d="M190 120l5 14 14 5-14 5-5 14-5-14-14-5 14-5z" fill="#143f3f"/>
-        <path d="M30 200l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#19a0a1"/>
-      </svg>
+    <div class="art">
+      <picture>
+        <source media="(max-width:900px)" srcset="img/camilapp-bienestar-femenino-productividad-inteligencia-artificial-movil.webp" type="image/webp">
+        <source srcset="img/camilapp-bienestar-femenino-productividad-inteligencia-artificial.webp" type="image/webp">
+        <img src="img/camilapp-bienestar-femenino-productividad-inteligencia-artificial.png" alt="Ilustración realista de una mujer en grafito rodeada de elementos que representan el bienestar femenino, la energía personal y la productividad." width="1158" height="772" decoding="async">
+      </picture>
     </div>
   </div>
 </section>
