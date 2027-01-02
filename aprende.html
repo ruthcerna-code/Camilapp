@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aprende con Camila | Camilapp</title>
 <meta name="description" content="Biblioteca educativa de Camilapp sobre ciclo menstrual, energía, carga mental, organización personal y perimenopausia.">
+<meta name="author" content="Beatriz Cerna">
 <link rel="canonical" href="https://www.camilapp.com/aprende.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Camilapp">
@@ -25,8 +26,8 @@ if(/^(localhost|127\.0\.0\.1)$/.test(location.hostname)){
   document.head.appendChild(robots);
 }
 </script>
-<link rel="icon" type="image/png" href="img/logo-camilapp.png">
-<link rel="apple-touch-icon" href="img/logo-camilapp.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/logo-camilapp-192.png">
+<link rel="apple-touch-icon" href="img/logo-camilapp-192.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -36,7 +37,8 @@ if(/^(localhost|127\.0\.0\.1)$/.test(location.hostname)){
       "name": "Aprende con Camila",
       "url": "https://www.camilapp.com/aprende.html",
       "inLanguage": "es",
-      "description": "Biblioteca educativa de Camilapp sobre ciclo menstrual, energía, carga mental, organización personal y perimenopausia."
+      "description": "Biblioteca educativa de Camilapp sobre ciclo menstrual, energía, carga mental, organización personal y perimenopausia.",
+      "author": {"@type": "Person", "name": "Beatriz Cerna", "jobTitle": "Creadora de Camilapp"}
     },
     {
       "@type": "BreadcrumbList",
@@ -48,16 +50,19 @@ if(/^(localhost|127\.0\.0\.1)$/.test(location.hostname)){
   ]
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="preload" href="fuentes/DMSans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/Fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"DM Sans";font-style:normal;font-weight:400 700;font-display:swap;src:url("fuentes/DMSans.woff2") format("woff2")}
+@font-face{font-family:"Fraunces";font-style:normal;font-weight:700;font-display:swap;src:url("fuentes/Fraunces.woff2") format("woff2")}
+</style>
 <link rel="stylesheet" href="css/pagina.css">
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <header>
   <div class="bar">
-    <a class="logo" href="/"><img src="img/logo-camilapp.png" alt="" width="40" height="40">Camilapp</a>
+    <a class="logo" href="/"><img src="img/logo-camilapp-132.webp" alt="" width="40" height="40">Camilapp</a>
     <nav aria-label="Principal">
       <a href="/#como-funciona">Cómo funciona</a>
       <a href="aprende.html">Aprende</a>
@@ -68,6 +73,7 @@ if(/^(localhost|127\.0\.0\.1)$/.test(location.hostname)){
 <main id="contenido">
   <p class="crumb"><a href="/">Camilapp</a> · Aprende</p>
   <h1>Aprende con Camila</h1>
+  <p class="date">Por Beatriz Cerna, creadora de Camilapp</p>
   <p class="lead">Aquí puedes consultar las lecturas educativas de Camilapp. Cada texto responde una pregunta concreta y termina con algo que puedes probar en tu vida cotidiana.</p>
   <p>Estas lecturas son educativas. No diagnostican, no miden hormonas y no reemplazan una consulta de salud. El aporte de Camilapp es proponer una forma práctica de observar tus propios días.</p>
 
@@ -144,7 +150,7 @@ if(/^(localhost|127\.0\.0\.1)$/.test(location.hostname)){
 </main>
 <footer>
   <div class="wrap">
-    <a class="logo" href="/"><img src="img/logo-camilapp.png" alt="" width="36" height="36">Camilapp</a>
+    <a class="logo" href="/"><img src="img/logo-camilapp-132.webp" alt="" width="36" height="36">Camilapp</a>
     <p>Camila te propone. Tú decides.</p>
     <p><a href="/">Inicio</a> · <a href="privacidad.html">Aviso de privacidad</a> · <a href="mailto:contacto@ruthcerna.com">contacto@ruthcerna.com</a></p>
   </div>

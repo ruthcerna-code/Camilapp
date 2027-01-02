@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Camilapp: Productividad y bienestar femenino con IA</title>
 <meta name="description" content="Camilapp es una app de productividad y bienestar femenino con IA que te ayuda a organizar tus actividades según tu energía, emociones y ciclo menstrual.">
+<meta name="author" content="Beatriz Cerna">
 <link rel="canonical" href="https://www.camilapp.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Camilapp">
@@ -28,8 +29,8 @@ if(/^(localhost|127\.0\.0\.1)$/.test(location.hostname)){
   document.head.appendChild(robots);
 }
 </script>
-<link rel="icon" type="image/png" href="img/logo-camilapp.png">
-<link rel="apple-touch-icon" href="img/logo-camilapp.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/logo-camilapp-192.png">
+<link rel="apple-touch-icon" href="img/logo-camilapp-192.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -49,6 +50,7 @@ if(/^(localhost|127\.0\.0\.1)$/.test(location.hostname)){
       "slogan": "Camila te propone. Tú decides.",
       "applicationCategory": "LifestyleApplication",
       "operatingSystem": "Web",
+      "creator": {"@type": "Person", "name": "Beatriz Cerna", "jobTitle": "Creadora de Camilapp"},
       "inLanguage": "es"
     },
     {
@@ -57,7 +59,9 @@ if(/^(localhost|127\.0\.0\.1)$/.test(location.hostname)){
       "url": "https://www.camilapp.com/",
       "logo": "https://www.camilapp.com/img/logo-camilapp.png",
       "slogan": "Camila te propone. Tú decides.",
-      "email": "contacto@ruthcerna.com"
+      "description": "Camilapp es una app de productividad y bienestar femenino con IA que te ayuda a organizar tus actividades según tu energía, emociones y ciclo menstrual.",
+      "email": "contacto@ruthcerna.com",
+      "founder": {"@type": "Person", "name": "Beatriz Cerna", "jobTitle": "Creadora de Camilapp"}
     },
     {
       "@type": "WebSite",
@@ -84,9 +88,12 @@ if(/^(localhost|127\.0\.0\.1)$/.test(location.hostname)){
   ]
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="preload" href="fuentes/DMSans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/Fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"DM Sans";font-style:normal;font-weight:400 700;font-display:swap;src:url("fuentes/DMSans.woff2") format("woff2")}
+@font-face{font-family:"Fraunces";font-style:normal;font-weight:700;font-display:swap;src:url("fuentes/Fraunces.woff2") format("woff2")}
+</style>
 <style>
 :root{color-scheme:light;--pink:#c9ebea;--cream:#fff9f0;--ink:#143f3f;--hot:#ff8f50;--teal:#19a0a1;--tealbg:#d4f0ef;--sun:#f7d24b;--gold:#f4c34c;--text:#143f3f;--muted:#3f6666}
 *{box-sizing:border-box;min-width:0}
@@ -252,7 +259,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:10px 16px}
 <header>
   <nav aria-label="Principal">
     <a class="logo" href="#inicio" aria-label="Camilapp, inicio">
-      <img src="img/logo-camilapp.png" alt="" width="44" height="44">
+      <img src="img/logo-camilapp-132.webp" alt="" width="44" height="44">
       Camilapp
     </a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Abrir menú">
@@ -284,7 +291,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:10px 16px}
     </div>
     <div class="art">
       <picture>
-        <source media="(max-width:900px)" srcset="img/camilapp-bienestar-femenino-productividad-inteligencia-artificial-movil.webp" type="image/webp">
+        <source media="(max-width:900px)" srcset="img/camilapp-bienestar-femenino-productividad-inteligencia-artificial-movil-500.webp 500w, img/camilapp-bienestar-femenino-productividad-inteligencia-artificial-movil.webp 680w" sizes="280px" type="image/webp">
         <source srcset="img/camilapp-bienestar-femenino-productividad-inteligencia-artificial.webp" type="image/webp">
         <img src="img/camilapp-bienestar-femenino-productividad-inteligencia-artificial.png" alt="Ilustración realista de una mujer en grafito rodeada de elementos que representan el bienestar femenino, la energía personal y la productividad." width="1158" height="772" decoding="async">
       </picture>
@@ -306,7 +313,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:10px 16px}
     </div>
     <div class="phone" role="group" aria-label="Ejemplo de conversación con Camila">
       <div class="screen">
-        <div class="top"><span class="av"><img src="img/logo-camilapp.png" alt="" width="30" height="30"></span><span>Camila<small>Tu compañera para organizar el día</small></span></div>
+        <div class="top"><span class="av"><img src="img/logo-camilapp-132.webp" alt="" width="30" height="30"></span><span>Camila<small>Tu compañera para organizar el día</small></span></div>
         <div class="msg me"><b>Tú</b>«¿En qué fase del ciclo estoy hoy?»</div>
         <div class="msg cam"><b>Camila</b>«Según las fechas que anotaste, hoy estás en la fase folicular. Te la muestro aquí.»</div>
         <div class="fase">
@@ -563,7 +570,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:10px 16px}
 
 <footer>
   <div class="wrap">
-    <a class="logo" href="#inicio"><img src="img/logo-camilapp.png" alt="" width="36" height="36">Camilapp</a>
+    <a class="logo" href="#inicio"><img src="img/logo-camilapp-132.webp" alt="" width="36" height="36">Camilapp</a>
     <p>Camila te propone. Tú decides.</p>
     <nav aria-label="Pie de página">
       <a href="#como-funciona">Cómo funciona</a>
