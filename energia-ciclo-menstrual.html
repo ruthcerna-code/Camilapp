@@ -77,6 +77,12 @@ if(/^(localhost|127\.0\.0\.1)$/.test(location.hostname)){
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "Aprende con Camila",
+          "item": "https://www.camilapp.com/aprende.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "¿En qué fase del ciclo menstrual tengo más energía?",
           "item": "https://www.camilapp.com/energia-ciclo-menstrual.html"
         }
@@ -198,16 +204,16 @@ a:focus-visible,summary:focus-visible{outline:3px solid #143f3f;outline-offset:3
 <header><a href="/"><img src="img/logo-camilapp.png" alt="" width="40" height="40">Camilapp</a></header>
 <main id="contenido">
   <article>
-  <nav class="crumb" aria-label="Miga de pan"><a href="/">Camilapp</a> · Artículo</nav>
+  <nav class="crumb" aria-label="Miga de pan"><a href="/">Camilapp</a> · <a href="aprende.html">Aprende</a></nav>
   <h1><span class="mark">¿En qué fase del ciclo menstrual tengo más energía?</span></h1>
   <p class="date">Por Beatriz Cerna, creadora de Camilapp · Publicado el <time datetime="2026-12-27">27 de diciembre de 2026</time> · Actualizado el <time datetime="2026-12-27">27 de diciembre de 2026</time></p>
 
   <p class="lead">La fase folicular, que va del final de la regla a la ovulación, es la que más suele asociarse con tener energía. Aun así, no hay una fase que sea la mejor para todas: también influyen cómo dormiste, el estrés y tu salud. Para saber cuál es la tuya, anota tu energía del 1 al 5 durante al menos un ciclo completo y compara el promedio de cada fase.</p>
 
   <section class="experiencia" aria-label="Ejemplo de la experiencia">
-  <p class="pregunta"><span class="mark">¿En qué fase del ciclo menstrual tengo más energía?</span></p>
+  <p class="pregunta">Ejemplo de la experiencia</p>
   <div class="demo">
-    <p class="demo-intro">En este ejemplo, le preguntas a Camila en qué fase estás y ella te la muestra con tus registros.</p>
+    <p class="demo-intro">Así funcionará Camilapp, que hoy está en desarrollo. En este ejemplo, le preguntas a Camila en qué fase estás y ella te la muestra con tus registros.</p>
     <div class="phone" role="group" aria-label="Ejemplo de conversación con Camila">
       <div class="screen">
         <div class="top"><span class="av"><img src="img/logo-camilapp.png" alt="" width="30" height="30"></span><span>Camila<small>Tu compañera para organizar el día</small></span></div>
@@ -226,9 +232,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid #143f3f;outline-offset:3
   </section>
 
   <h2>¿Cómo suele cambiar la energía en cada fase?</h2>
-  <h3>Qué indica la evidencia disponible</h3>
-  <p>Algunas personas notan cambios de energía, motivación o sociabilidad a lo largo del ciclo. Esas descripciones no son universales.</p>
-  <h3>Qué puede variar entre personas</h3>
+  <p>Algunas mujeres notan cambios de energía, motivación o sociabilidad a lo largo del ciclo, pero no les pasa a todas, según <a href="#fuentes">Clue</a>.</p>
   <p>Esta tabla usa como ejemplo un ciclo de 28 días. El tuyo puede ser distinto: en la mayoría de las mujeres adultas dura entre 21 y 35 días, según el <a href="#fuentes">NICHD</a>, el instituto de salud infantil y desarrollo humano de Estados Unidos.</p>
   <div class="tbl">
     <table>
@@ -266,7 +270,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid #143f3f;outline-offset:3
   </ol>
   <h3>Aporte propio de Camilapp</h3>
   <div class="box">
-    <p style="margin:0">En Camilapp proponemos una regla concreta para no confundir un mal día con un patrón: comparar dos fases solo si cada una tiene al menos 4 días anotados, y hablar de diferencia solo si sus promedios se separan 0,7 puntos o más en la escala del 1 al 5. Con los mismos registros miramos también el sueño, porque una semana de noches cortas puede parecer un efecto del ciclo.</p>
+    <p style="margin:0">En Camilapp proponemos una regla concreta para no confundir un mal día con un patrón: comparar dos fases solo si cada una tiene al menos 4 días anotados, y hablar de diferencia solo si sus promedios se separan 0,7 puntos o más en la escala del 1 al 5. Con los mismos registros proponemos mirar también el sueño, porque una semana de noches cortas puede parecer un efecto del ciclo.</p>
   </div>
   <p>Este criterio es un aporte práctico de Camilapp, no una medida médica ni una validación científica. Si no aparece una diferencia clara, eso también es una respuesta: quizás tu energía depende más de otras cosas que de tu ciclo.</p>
   <figure style="max-width:340px">
@@ -274,30 +278,30 @@ a:focus-visible,summary:focus-visible{outline:3px solid #143f3f;outline-offset:3
       <source srcset="img/app-registro-energia.webp" type="image/webp">
       <img src="img/app-registro-energia.png" alt="Pantalla «¿Cómo estás hoy?» de la app Camilapp, donde se marca del 1 al 5 la energía, la concentración, el cansancio, el ánimo, el estrés, el sueño y el dolor físico" width="720" height="1134" loading="lazy">
     </picture>
-    <figcaption>El registro diario de Camilapp, con datos simulados.</figcaption>
+    <figcaption>Pantalla del registro diario en la versión en desarrollo de Camilapp, con datos simulados.</figcaption>
   </figure>
 
-  <h2>¿Cómo genera Camilapp tu patrón?</h2>
-  <p>La propuesta de Camilapp es generar un patrón a partir de la información que tú ingresas, no de lo que «debería» pasarte en cada fase. El registro en la app y el resumen de patrones se están desarrollando con las participantes del piloto.</p>
+  <h2>¿Cómo generará Camilapp tu patrón?</h2>
+  <p>Camilapp está en desarrollo y hoy puedes inscribirte al piloto. La propuesta es generar un patrón de comportamiento a partir de la información que tú ingreses, no de lo que «debería» pasarte en cada fase. Mientras tanto, puedes hacer el registro de los pasos anteriores en papel o en las notas de tu teléfono.</p>
   <h3>Cómo se plantea el análisis</h3>
   <div class="tbl">
     <table>
-      <thead><tr><th scope="col">Paso</th><th scope="col">Qué ocurre en la app</th></tr></thead>
+      <thead><tr><th scope="col">Paso</th><th scope="col">Qué hará la app</th></tr></thead>
       <tbody>
-        <tr><th scope="row" style="background:var(--tealbg);color:var(--ink)">Lo que ingresas</th><td>Tu energía, tu sueño, tu ánimo, tus síntomas, las fechas de tu regla y las actividades que planificas.</td></tr>
-        <tr><th scope="row" style="background:var(--tealbg);color:var(--ink)">Tu patrón propio</th><td>Desde las 2 semanas, y con al menos 10 registros de energía, compara tu energía con tu sueño y con la fase estimada de tu ciclo.</td></tr>
-        <tr><th scope="row" style="background:var(--tealbg);color:var(--ink)">Tu patrón del mes</th><td>Cada 30 días resume tu energía, tu sueño, tu ánimo y tus actividades. Si autorizaste la IA, ella escribe el resumen; si no, lo arma la app con tus cifras.</td></tr>
-        <tr><th scope="row" style="background:var(--tealbg);color:var(--ink)">Si no hay patrón</th><td>Te lo dice, en lugar de inventarlo.</td></tr>
+        <tr><th scope="row" style="background:var(--tealbg);color:var(--ink)">Lo que ingresarás</th><td>Tu energía, tu sueño, tu ánimo, tus síntomas, las fechas de tu regla y las actividades que planifiques.</td></tr>
+        <tr><th scope="row" style="background:var(--tealbg);color:var(--ink)">Tu patrón propio</th><td>Desde las 2 semanas, y con al menos 10 registros de energía, comparará tu energía con tu sueño y con la fase estimada de tu ciclo.</td></tr>
+        <tr><th scope="row" style="background:var(--tealbg);color:var(--ink)">Tu patrón del mes</th><td>Cada 30 días resumirá tu energía, tu sueño, tu ánimo y tus actividades. Si autorizas la IA, ella escribirá el resumen; si no, lo armará la app con tus cifras.</td></tr>
+        <tr><th scope="row" style="background:var(--tealbg);color:var(--ink)">Si no hay patrón</th><td>Te lo dirá, en lugar de inventarlo.</td></tr>
       </tbody>
     </table>
   </div>
-  <p>La app avisa que, sin 30 días seguidos de registro, el análisis puede tener errores. La fase es una estimación por fechas y el patrón no es un diagnóstico. Las dos funciones son parte de Camilapp Plus, que por ahora se puede probar sin costo. Estas funciones se están desarrollando con el piloto y no constituyen una validación científica de Camilapp.</p>
+  <p>La app avisará que, sin 30 días seguidos de registro, el análisis puede tener errores. La fase será una estimación por fechas y el patrón no será un diagnóstico. Este análisis no constituye una validación científica de Camilapp.</p>
   <figure style="max-width:460px">
     <picture>
       <source srcset="img/app-tus-patrones.webp" type="image/webp">
       <img src="img/app-tus-patrones.png" alt="Pantalla «Tus patrones» de la app Camilapp, con el mensaje de que la energía es más alta en la fase folicular y el promedio de dos fases" width="900" height="710" loading="lazy">
     </picture>
-    <figcaption>Una prueba con 42 días de registros simulados. No son datos de una usuaria real.</figcaption>
+    <figcaption>Pantalla de la versión en desarrollo, en una prueba con 42 días de registros simulados. No son datos de una usuaria real.</figcaption>
   </figure>
 
   <h2>¿Cómo uso mi patrón para organizar la semana?</h2>
@@ -318,7 +322,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid #143f3f;outline-offset:3
   <h3>¿Por qué tengo menos energía antes de la regla?</h3>
   <p>Después de ovular sube la progesterona, que puede tener un efecto calmante y también alterar el sueño, según Clue. Al final de esta fase algunas mujeres tienen síntomas premenstruales, como fatiga. Si el cansancio es intenso o te impide hacer tu vida normal, consulta con tu matrona o ginecóloga.</p>
   <h3>¿Sirve este registro si uso anticonceptivos hormonales?</h3>
-  <p>Sirve para conocer tu energía, pero no para compararla por fases. Puedes comparar tu energía con tu sueño, tu estrés y tu carga de trabajo. Si más adelante la app estima fases, esa estimación depende de las fechas del ciclo y no sustituye un criterio clínico.</p>
+  <p>Sirve para conocer tu energía, pero no para compararla por fases. Puedes comparar tu energía con tu sueño, tu estrés y tu carga de trabajo.</p>
 
   <h2>Artículos relacionados</h2>
   <ul class="related">
